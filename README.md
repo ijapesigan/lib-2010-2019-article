@@ -1,7 +1,7 @@
 lib-2010-2019-article
 ================
 Ivan Jacob Agaloos Pesigan
-2026-11-13
+2026-11-30 20:22:46
 
 <!-- README.md is generated from .setup/readme/README.Rmd. Please edit that file -->
 
@@ -1765,11 +1765,31 @@ modeling. *Frontiers in Psychology*, *6*.
 
 </div>
 
+<div id="ref-Selya-Rose-Dierker-etal-2012" class="csl-entry">
+
+Selya, A. S., Rose, J. S., Dierker, L. C., Hedeker, D., & Mermelstein,
+R. J. (2012). A practical guide to calculating
+<span class="nocase">Cohen’s</span> $f^2$, a measure of local effect
+size, from PROC MIXED. *Frontiers in Psychology*, *3*.
+<https://doi.org/10.3389/fpsyg.2012.00111>
+
+</div>
+
 <div id="ref-Shrout-2011" class="csl-entry">
 
 Shrout, P. E. (2011). Commentary: Mediation analysis, causal process,
 and cross-sectional data. *Multivariate Behavioral Research*, *46*(5),
 852–860. <https://doi.org/10.1080/00273171.2011.606718>
+
+</div>
+
+<div id="ref-Shrout-Stadler-Lane-etal-2018" class="csl-entry">
+
+Shrout, P. E., Stadler, G., Lane, S. P., McClure, M. J., Jackson, G. L.,
+Clavél, F. D., Iida, M., Gleason, M. E. J., Xu, J. H., & Bolger, N.
+(2018). Initial elevation bias in subjective reports. *Proceedings of
+the National Academy of Sciences*, *115*(1), E15–E23.
+<https://doi.org/10.1073/pnas.1712277115>
 
 </div>
 
