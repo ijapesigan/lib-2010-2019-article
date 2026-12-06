@@ -1,7 +1,7 @@
 lib-2010-2019-article
 ================
 Ivan Jacob Agaloos Pesigan
-2026-12-04 04:11:14
+2026-12-06 03:18:41
 
 <!-- README.md is generated from .setup/readme/README.Rmd. Please edit that file -->
 
@@ -35,6 +35,13 @@ Royal Statistical Society. Series A (Statistics in Society)*, *175*(4),
 
 </div>
 
+<div id="ref-Ahn-2014" class="csl-entry">
+
+Ahn, H. (2014). Discussion. *International Statistical Review*, *82*(3),
+357–359. <https://doi.org/10.1111/insr.12061>
+
+</div>
+
 <div id="ref-Albert-Li-Sun-etal-2019" class="csl-entry">
 
 Albert, J. M., Li, Y., Sun, J., Woyczynski, W. A., & Nelson, S. (2019).
@@ -55,10 +62,20 @@ of nonnormality. *Educational and Psychological Measurement*, *70*(6),
 <div id="ref-Appelbaum-Cooper-Kline-etal-2018" class="csl-entry">
 
 Appelbaum, M., Cooper, H., Kline, R. B., Mayo-Wilson, E., Nezu, A. M., &
-Rao, S. M. (2018). Journal article reporting standards for quantitative
+Rao, S. M. (2018a). Journal article reporting standards for quantitative
 research in psychology: The <span class="nocase">APA Publications and
 Communications Board</span> task force report. *American Psychologist*,
 *73*(7), 947–947. <https://doi.org/10.1037/amp0000389>
+
+</div>
+
+<div id="ref-Appelbaum-Cooper-Kline-etal-2018b" class="csl-entry">
+
+Appelbaum, M., Cooper, H., Kline, R. B., Mayo-Wilson, E., Nezu, A. M., &
+Rao, S. M. (2018b). Journal article reporting standards for quantitative
+research in psychology: The <span class="nocase">APA Publications and
+Communications Board</span> task force report. *American Psychologist*,
+*73*(1), 3–25. <https://doi.org/10.1037/amp0000191>
 
 </div>
 
@@ -80,12 +97,40 @@ predictors and mediators in multilevel and time-series models.
 
 </div>
 
+<div id="ref-Azur-Stuart-Frangakis-etal-2011" class="csl-entry">
+
+Azur, M. J., Stuart, E. A., Frangakis, C., & Leaf, P. J. (2011).
+Multiple imputation by chained equations: What is it and how does it
+work? *International Journal of Methods in Psychiatric Research*,
+*20*(1), 40–49. <https://doi.org/10.1002/mpr.329>
+
+</div>
+
 <div id="ref-Bainter-Curran-2015" class="csl-entry">
 
 Bainter, S. A., & Curran, P. J. (2015). Advantages of integrative data
 analysis for developmental research. *Journal of Cognition and
 Development*, *16*(1), 1–10.
 <https://doi.org/10.1080/15248372.2013.871721>
+
+</div>
+
+<div id="ref-Banks-Field-Oswald-etal-2019" class="csl-entry">
+
+Banks, G. C., Field, J. G., Oswald, F. L., O’Boyle, E. H., Landis, R.
+S., Rupp, D. E., & Rogelberg, S. G. (2019). Answers to 18 questions
+about open science practices. *Journal of Business and Psychology*,
+*34*(3), 257–270. <https://doi.org/10.1007/s10869-018-9547-8>
+
+</div>
+
+<div id="ref-Barfield-Shen-Just-etal-2017" class="csl-entry">
+
+Barfield, R., Shen, J., Just, A. C., Vokonas, P. S., Schwartz, J.,
+Baccarelli, A. A., VanderWeele, T. J., & Lin, X. (2017). Testing for the
+indirect effect under the null for genome-wide mediation analyses.
+*Genetic Epidemiology*, *41*(8), 824–833.
+<https://doi.org/10.1002/gepi.22084>
 
 </div>
 
@@ -119,6 +164,15 @@ clinical care. *Addiction*, *110*(1), 1–3.
 Bates, D., Mächler, M., Bolker, B., & Walker, S. (2015). Fitting linear
 mixed-effects models using <span class="nocase">lme4</span>. *Journal of
 Statistical Software*, *67*(1). <https://doi.org/10.18637/jss.v067.i01>
+
+</div>
+
+<div id="ref-Beasley-2014" class="csl-entry">
+
+Beasley, T. M. (2014). Tests of mediation: Paradoxical decline in
+statistical power as a function of mediator collinearity. *The Journal
+of Experimental Education*, *82*(3), 283–306.
+<https://doi.org/10.1080/00220973.2013.813360>
 
 </div>
 
@@ -159,11 +213,36 @@ models: Testing and interval estimation for indirect effects.
 
 </div>
 
+<div id="ref-Bishara-Hittner-2012" class="csl-entry">
+
+Bishara, A. J., & Hittner, J. B. (2012). Testing the significance of a
+correlation with nonnormal data: Comparison of Pearson, Spearman,
+transformation, and resampling approaches. *Psychological Methods*,
+*17*(3), 399–417. <https://doi.org/10.1037/a0028087>
+
+</div>
+
+<div id="ref-Bishara-Hittner-2017" class="csl-entry">
+
+Bishara, A. J., & Hittner, J. B. (2017). Confidence intervals for
+correlations when data are not normal. *Behavior Research Methods*,
+*49*(1), 294–309. <https://doi.org/10.3758/s13428-016-0702-8>
+
+</div>
+
 <div id="ref-Blanca-Arnau-LopezMontiel-etal-2013" class="csl-entry">
 
 Blanca, M. J., Arnau, J., Lopez-Montiel, D., Bono, R., & Bendayan, R.
 (2013). Skewness and kurtosis in real data samples. *Methodology*,
 *9*(2), 78–84. <https://doi.org/10.1027/1614-2241/a000057>
+
+</div>
+
+<div id="ref-Blanca-Alarcon-Bono-2018" class="csl-entry">
+
+Blanca, M. J., Alarcón, R., & Bono, R. (2018). Current practices in data
+analysis procedures in psychology: What has changed? *Frontiers in
+Psychology*, *9*(2018). <https://doi.org/10.3389/fpsyg.2018.02558>
 
 </div>
 
@@ -229,12 +308,37 @@ Clinical and Experimental Research*, *38*(12), 3060–3067.
 
 </div>
 
+<div id="ref-Bono-Blanca-Arnau-etal-2017" class="csl-entry">
+
+Bono, R., Blanca, M. J., Arnau, J., & Gómez-Benito, J. (2017).
+Non-normal distributions commonly used in health, education, and social
+sciences: A systematic review. *Frontiers in Psychology*, *8*(2017).
+<https://doi.org/10.3389/fpsyg.2017.01602>
+
+</div>
+
+<div id="ref-Boomsma-2013" class="csl-entry">
+
+Boomsma, A. (2013). Reporting Monte Carlo studies in structural equation
+modeling. *Structural Equation Modeling: A Multidisciplinary Journal*,
+*20*(3), 518–540. <https://doi.org/10.1080/10705511.2013.797839>
+
+</div>
+
 <div id="ref-Borenstein-Higgins-Hedges-etal-2017" class="csl-entry">
 
 Borenstein, M., Higgins, J. P. T., Hedges, L. V., & Rothstein, H. R.
 (2017). Basics of meta-analysis: $I^2$ is not an absolute measure of
 heterogeneity. *Research Synthesis Methods*, *8*(1), 5–18.
 <https://doi.org/10.1002/jrsm.1230>
+
+</div>
+
+<div id="ref-Bosco-Aguinis-Singh-etal-2015" class="csl-entry">
+
+Bosco, F. A., Aguinis, H., Singh, K., Field, J. G., & Pierce, C. A.
+(2015). Correlational effect size benchmarks. *Journal of Applied
+Psychology*, *100*(2), 431–449. <https://doi.org/10.1037/a0038047>
 
 </div>
 
@@ -254,6 +358,16 @@ Bou, J. C., & Satorra, A. (2018). Univariate versus multivariate
 modeling of panel data: Model specification and goodness-of-fit testing.
 *Organizational Research Methods*, *21*(1), 150–196.
 <https://doi.org/10.1177/1094428117715509>
+
+</div>
+
+<div id="ref-Braeken-Kuppens-DeBoeck-etal-2013" class="csl-entry">
+
+Braeken, J., Kuppens, P., De Boeck, P., & Tuerlinckx, F. (2013).
+Contextualized personality questionnaires: A case for copulas in
+structural equation models for categorical data. *Multivariate
+Behavioral Research*, *48*(6), 845–870.
+<https://doi.org/10.1080/00273171.2013.827965>
 
 </div>
 
@@ -350,6 +464,14 @@ D. M. (2013). The wear and tear of daily stressors on mental health.
 
 </div>
 
+<div id="ref-Cheema-2014" class="csl-entry">
+
+Cheema, J. R. (2014). A review of missing data handling methods in
+education research. *Review of Educational Research*, *84*(4), 487–508.
+<https://doi.org/10.3102/0034654314532697>
+
+</div>
+
 <div id="ref-Chen-Daniel-Ziad-etal-2011" class="csl-entry">
 
 Chen, G., Glen, D. R., Saad, Z. S., Hamilton, J. P., Thomason, M. E.,
@@ -357,6 +479,15 @@ Gotlib, I. H., & Cox, R. W. (2011). Vector autoregression, structural
 equation modeling, and their synthesis in neuroimaging data analysis.
 *Computers in Biology and Medicine*, *41*(12), 1142–1155.
 <https://doi.org/10.1016/j.compbiomed.2011.09.004>
+
+</div>
+
+<div id="ref-Cheung-2010" class="csl-entry">
+
+Cheung, M. W.-L. (2010). Fixed-effects meta-analyses as multiple-group
+structural equation models. *Structural Equation Modeling: A
+Multidisciplinary Journal*, *17*(3), 481–509.
+<https://doi.org/10.1080/10705511.2010.489367>
 
 </div>
 
@@ -369,12 +500,29 @@ Journal*, *20*(3), 429–454.
 
 </div>
 
+<div id="ref-Cheung-2014b" class="csl-entry">
+
+Cheung, M. W.-L. (2014a). Fixed- and random-effects meta-analytic
+structural equation modeling: Examples and analyses in R. *Behavior
+Research Methods*, *46*(1), 29–40.
+<https://doi.org/10.3758/s13428-013-0361-y>
+
+</div>
+
 <div id="ref-Cheung-2014" class="csl-entry">
 
-Cheung, M. W.-L. (2014). Modeling dependent effect sizes with
+Cheung, M. W.-L. (2014b). Modeling dependent effect sizes with
 three-level meta-analyses: A structural equation modeling approach.
 *Psychological Methods*, *19*(2), 211–229.
 <https://doi.org/10.1037/a0032968>
+
+</div>
+
+<div id="ref-Cheung-2015b" class="csl-entry">
+
+Cheung, M. W.-L. (2015). <span class="nocase">metaSEM</span>: An R
+package for meta-analysis using structural equation modeling. *Frontiers
+in Psychology*, *5*(2015). <https://doi.org/10.3389/fpsyg.2014.01521>
 
 </div>
 
@@ -393,6 +541,32 @@ Cheung, M. W.-L., & Cheung, S. F. (2016). Random-effects models for
 meta-analytic structural equation modeling: Review, issues, and
 illustrations. *Research Synthesis Methods*, *7*(2), 140–155.
 <https://doi.org/10.1002/jrsm.1166>
+
+</div>
+
+<div id="ref-Cheung-Hafdahl-2016" class="csl-entry">
+
+Cheung, M. W.-L., & Hafdahl, A. R. (2016). Special issue on
+meta-analytic structural equation modeling: Introduction from the guest
+editors. *Research Synthesis Methods*, *7*(2), 112–120.
+<https://doi.org/10.1002/jrsm.1212>
+
+</div>
+
+<div id="ref-Cheung-Hong-2017" class="csl-entry">
+
+Cheung, M. W.-L., & Hong, R. Y. (2017). Applications of meta-analytic
+structural equation modelling in health psychology: Examples, issues,
+and recommendations. *Health Psychology Review*, *11*(3), 265–279.
+<https://doi.org/10.1080/17437199.2017.1343678>
+
+</div>
+
+<div id="ref-Cheung-Jak-2016" class="csl-entry">
+
+Cheung, M. W.-L., & Jak, S. (2016). Analyzing big data in psychology: A
+split/analyze/meta-analyze approach. *Frontiers in Psychology*,
+*7*(2016). <https://doi.org/10.3389/fpsyg.2016.00738>
 
 </div>
 
@@ -432,11 +606,35 @@ Research*, *46*(2), 303–339.
 
 </div>
 
+<div id="ref-Ciampi-2014" class="csl-entry">
+
+Ciampi, A. (2014). Discussion. *International Statistical Review*,
+*82*(3), 352–357. <https://doi.org/10.1111/insr.12065>
+
+</div>
+
 <div id="ref-Clapp-Madden-Mooney-etal-2017" class="csl-entry">
 
 Clapp, J. D., Madden, D. R., Mooney, D. D., & Dahlquist, K. E. (2017).
 Examining the social ecology of a bar-crawl: An exploratory pilot study.
 *PLOS ONE*, *12*(9). <https://doi.org/10.1371/journal.pone.0185238>
+
+</div>
+
+<div id="ref-Cornelius-Kershaw-2017" class="csl-entry">
+
+Cornelius, T., & Kershaw, T. (2017). Perception of partner sexual
+history: Effects on safe-sex intentions. *Health Psychology*, *36*(7),
+704–712. <https://doi.org/10.1037/hea0000474>
+
+</div>
+
+<div id="ref-Counsell-Harlow-2017" class="csl-entry">
+
+Counsell, A., & Harlow, Lisa. L. (2017). Reporting practices and use of
+quantitative methods in Canadian journal articles in psychology.
+*Canadian Psychology / Psychologie Canadienne*, *58*(2), 140–147.
+<https://doi.org/10.1037/cap0000074>
 
 </div>
 
@@ -541,6 +739,14 @@ Kuppens, P., & Tuerlinckx, F. (2019). Complex affect dynamics add
 limited information to the prediction of psychological well-being.
 *Nature Human Behaviour*, *3*(5), 478–491.
 <https://doi.org/10.1038/s41562-019-0555-0>
+
+</div>
+
+<div id="ref-DeMartini-Carey-2012" class="csl-entry">
+
+DeMartini, K. S., & Carey, K. B. (2012). Optimizing the use of the AUDIT
+for alcohol screening in college students. *Psychological Assessment*,
+*24*(4), 954–963. <https://doi.org/10.1037/a0028519>
 
 </div>
 
@@ -699,6 +905,33 @@ self-regulation, and coping. *Child Development Perspectives*, *7*(1),
 
 </div>
 
+<div id="ref-Falk-Biesanz-2011" class="csl-entry">
+
+Falk, C. F., & Biesanz, J. C. (2011). Abstract: Inference and interval
+estimation for indirect effects with latent variable models.
+*Multivariate Behavioral Research*, *46*(6), 1012–1012.
+<https://doi.org/10.1080/00273171.2011.636702>
+
+</div>
+
+<div id="ref-Falk-Biesanz-2015" class="csl-entry">
+
+Falk, C. F., & Biesanz, J. C. (2015). Inference and interval estimation
+methods for indirect effects with latent variable models. *Structural
+Equation Modeling: A Multidisciplinary Journal*, *22*(1), 24–38.
+<https://doi.org/10.1080/10705511.2014.935266>
+
+</div>
+
+<div id="ref-Fay-Proschan-2010" class="csl-entry">
+
+Fay, M. P., & Proschan, M. A. (2010). Wilcoxon-Mann-Whitney or $t$-test?
+On assumptions for hypothesis tests and multiple interpretations of
+decision rules. *Statistics Surveys*, *4*(none), 1–39.
+<https://doi.org/10.1214/09-ss051>
+
+</div>
+
 <div id="ref-Finlay-Ram-Maggs-etal-2012" class="csl-entry">
 
 Finlay, A. K., Ram, N., Maggs, J. L., & Caldwell, L. L. (2012). Leisure
@@ -790,6 +1023,15 @@ emotions and upward spirals. *Perspectives on Psychological Science*,
 
 </div>
 
+<div id="ref-Fritz-Morris-Richler-2012" class="csl-entry">
+
+Fritz, C. O., Morris, P. E., & Richler, J. J. (2012). Effect size
+estimates: Current use, calculations, and interpretation. *Journal of
+Experimental Psychology: General*, *141*(1), 2–18.
+<https://doi.org/10.1037/a0024338>
+
+</div>
+
 <div id="ref-Fritz-Taylor-MacKinnon-2012" class="csl-entry">
 
 Fritz, M. S., Taylor, A. B., & MacKinnon, D. P. (2012). Explanation of
@@ -826,6 +1068,15 @@ connectivity mapping: An alternative to Granger causality testing using
 formal equivalences among SEM path modeling, VAR, and unified SEM.
 *NeuroImage*, *50*(3), 1118–1125.
 <https://doi.org/10.1016/j.neuroimage.2009.12.117>
+
+</div>
+
+<div id="ref-Geldhof-Preacher-Zyphur-2014" class="csl-entry">
+
+Geldhof, G. J., Preacher, K. J., & Zyphur, M. J. (2014). Reliability
+estimation in a multilevel confirmatory factor analysis framework.
+*Psychological Methods*, *19*(1), 72–91.
+<https://doi.org/10.1037/a0032138>
 
 </div>
 
@@ -935,6 +1186,15 @@ Hamaker, E. L., & Wichers, M. (2017). No time like the present:
 Discovering the hidden dynamics in intensive longitudinal data. *Current
 Directions in Psychological Science*, *26*(1), 10–15.
 <https://doi.org/10.1177/0963721416666518>
+
+</div>
+
+<div id="ref-Harlow-Korendijk-Hamaker-etal-2013" class="csl-entry">
+
+Harlow, L. L., Korendijk, E., Hamaker, E. L., Hox, J., & Duerr, S. R.
+(2013). A meta-view of multivariate statistical inference methods in
+European psychology journals. *Multivariate Behavioral Research*,
+*48*(5), 749–774. <https://doi.org/10.1080/00273171.2013.822784>
 
 </div>
 
@@ -1136,6 +1396,24 @@ inertia, and innovation variance. *Multivariate Behavioral Research*,
 
 </div>
 
+<div id="ref-Kamen-Jabson-Mustian-etal-2017" class="csl-entry">
+
+Kamen, C., Jabson, J. M., Mustian, K. M., & Boehmer, U. (2017). Minority
+stress, psychosocial resources, and psychological distress among sexual
+minority breast cancer survivors. *Health Psychology*, *36*(6), 529–537.
+<https://doi.org/10.1037/hea0000465>
+
+</div>
+
+<div id="ref-Kaplan-Fang-Kirby-2017" class="csl-entry">
+
+Kaplan, R. M., Fang, Z., & Kirby, J. (2017). Educational attainment and
+health outcomes: Data from the Medical Expenditures Panel Survey.
+*Health Psychology*, *36*(6), 598–608.
+<https://doi.org/10.1037/hea0000431>
+
+</div>
+
 <div id="ref-Kazak-2018" class="csl-entry">
 
 Kazak, A. E. (2018). Editorial: Journal article reporting standards.
@@ -1221,6 +1499,15 @@ Koval, P., Sütterlin, S., & Kuppens, P. (2016). Emotional inertia is
 associated with lower well-being when controlling for differences in
 emotional context. *Frontiers in Psychology*, *6*.
 <https://doi.org/10.3389/fpsyg.2015.01997>
+
+</div>
+
+<div id="ref-Kropko-Goodrich-Gelman-etal-2014" class="csl-entry">
+
+Kropko, J., Goodrich, B., Gelman, A., & Hill, J. (2014). Multiple
+imputation for continuous and categorical data: Comparing joint
+multivariate normal and conditional approaches. *Political Analysis*,
+*22*(4), 497–519. <https://doi.org/10.1093/pan/mpu007>
 
 </div>
 
@@ -1310,6 +1597,21 @@ Practices in Psychological Science*, *1*(2), 259–269.
 
 </div>
 
+<div id="ref-Lall-2016" class="csl-entry">
+
+Lall, R. (2016). How multiple imputation makes a difference. *Political
+Analysis*, *24*(4), 414–433. <https://doi.org/10.1093/pan/mpw020>
+
+</div>
+
+<div id="ref-Lee-Kim-Neblett-2017" class="csl-entry">
+
+Lee, D. B., Kim, E. S., & Neblett, E. W. (2017). The link between
+discrimination and telomere length in African American adults. *Health
+Psychology*, *36*(5), 458–467. <https://doi.org/10.1037/hea0000450>
+
+</div>
+
 <div id="ref-Leffingwell-Cooney-Murphy-etal-2013" class="csl-entry">
 
 Leffingwell, T. R., Cooney, N. J., Murphy, J. G., Luczak, S., Rosen, G.,
@@ -1326,6 +1628,15 @@ Leger, K. A., Charles, S. T., Turiano, N. A., & Almeida, D. M. (2016).
 Personality and stressor-related affect. *Journal of Personality and
 Social Psychology*, *111*(6), 917–928.
 <https://doi.org/10.1037/pspp0000083>
+
+</div>
+
+<div id="ref-LethSteensen-Gallitto-2016" class="csl-entry">
+
+Leth-Steensen, C., & Gallitto, E. (2016). Testing mediation in
+structural equation modeling: The effectiveness of the test of joint
+significance. *Educational and Psychological Measurement*, *76*(2),
+339–351. <https://doi.org/10.1177/0013164415593777>
 
 </div>
 
@@ -1380,6 +1691,90 @@ Accuracy in parameter estimates at the population and individual levels.
 
 </div>
 
+<div id="ref-Loeys-Moerkerke-Vansteelandt-2015" class="csl-entry">
+
+Loeys, T., Moerkerke, B., & Vansteelandt, S. (2015). A cautionary note
+on the power of the test for the indirect effect in mediation analysis.
+*Frontiers in Psychology*, *5*(2015).
+<https://doi.org/10.3389/fpsyg.2014.01549>
+
+</div>
+
+<div id="ref-Loh-2011" class="csl-entry">
+
+Loh, W.-Y. (2011). Classification and regression trees. *WIREs Data
+Mining and Knowledge Discovery*, *1*(1), 14–23.
+<https://doi.org/10.1002/widm.8>
+
+</div>
+
+<div id="ref-Loh-2014a" class="csl-entry">
+
+Loh, W.-Y. (2014a). Fifty years of classification and regression trees.
+*International Statistical Review*, *82*(3), 329–348.
+<https://doi.org/10.1111/insr.12016>
+
+</div>
+
+<div id="ref-Loh-2014b" class="csl-entry">
+
+Loh, W.-Y. (2014b). Rejoinder. *International Statistical Review*,
+*82*(3), 367–370. <https://doi.org/10.1111/insr.12057>
+
+</div>
+
+<div id="ref-Lu-Westfall-2019" class="csl-entry">
+
+Lu, Y., & Westfall, P. (2019). Simple and flexible Bayesian inferences
+for standardized regression coefficients. *Journal of Applied
+Statistics*, *46*(12), 2254–2288.
+<https://doi.org/10.1080/02664763.2019.1584609>
+
+</div>
+
+<div id="ref-Magnan-Cameron-2017" class="csl-entry">
+
+Magnan, R. E., & Cameron, L. D. (2017). A cross-sectional investigation
+of positive and negative smoker stereotypes and evaluations of cigarette
+warnings. *Health Psychology*, *36*(5), 486–492.
+<https://doi.org/10.1037/hea0000454>
+
+</div>
+
+<div id="ref-Mahalanobis-2018" class="csl-entry">
+
+Mahalanobis, P. C. (2018). Reprint of: On the generalised distance in
+statistics (1936). *Sankhya A*, *80*(S1), 1–7.
+<https://doi.org/10.1007/s13171-019-00164-5> (Original work published
+1936)
+
+</div>
+
+<div id="ref-Mair-Satorra-Bentler-2012" class="csl-entry">
+
+Mair, P., Satorra, A., & Bentler, P. M. (2012). Generating nonnormal
+multivariate data using copulas: Applications to SEM. *Multivariate
+Behavioral Research*, *47*(4), 547–565.
+<https://doi.org/10.1080/00273171.2012.692629>
+
+</div>
+
+<div id="ref-Mandel-2013" class="csl-entry">
+
+Mandel, M. (2013). Simulation-based confidence intervals for functions
+with complicated derivatives. *The American Statistician*, *67*(2),
+76–81. <https://doi.org/10.1080/00031305.2013.783880>
+
+</div>
+
+<div id="ref-Martone-GarciaCastro-VandenBos-2018" class="csl-entry">
+
+Martone, M. E., Garcia-Castro, A., & VandenBos, G. R. (2018). Data
+sharing in psychology. *American Psychologist*, *73*(2), 111–125.
+<https://doi.org/10.1037/amp0000242>
+
+</div>
+
 <div id="ref-Maxwell-Cole-Mitchell-2011" class="csl-entry">
 
 Maxwell, S. E., Cole, D. A., & Mitchell, M. A. (2011). Bias in
@@ -1387,6 +1782,14 @@ cross-sectional analyses of longitudinal mediation: Partial and complete
 mediation under an autoregressive model. *Multivariate Behavioral
 Research*, *46*(5), 816–841.
 <https://doi.org/10.1080/00273171.2011.606716>
+
+</div>
+
+<div id="ref-McDonald-2010" class="csl-entry">
+
+McDonald, G. C. (2010). Tracing ridge regression coefficients. *WIREs
+Computational Statistics*, *2*(6), 695–703.
+<https://doi.org/10.1002/wics.126>
 
 </div>
 
@@ -1404,6 +1807,15 @@ Miocevic, M., Gonzalez, O., Valente, M. J., & MacKinnon, D. P. (2018). A
 tutorial in Bayesian potential outcomes mediation analysis. *Structural
 Equation Modeling: A Multidisciplinary Journal*, *25*(1), 121–136.
 <https://doi.org/10.1080/10705511.2017.1342541>
+
+</div>
+
+<div id="ref-Miocevic-ORourke-MacKinnon-etal-2018" class="csl-entry">
+
+Miočević, M., O’Rourke, H. P., MacKinnon, D. P., & Brown, H. C. (2018).
+Statistical properties of four effect-size measures for mediation
+models. *Behavior Research Methods*, *50*(1), 285–301.
+<https://doi.org/10.3758/s13428-017-0870-1>
 
 </div>
 
@@ -1442,6 +1854,23 @@ studies to evaluate statistical methods. *Statistics in Medicine*,
 
 </div>
 
+<div id="ref-Muise-Bergeron-Impett-etal-2017" class="csl-entry">
+
+Muise, A., Bergeron, S., Impett, E. A., & Rosen, N. O. (2017). The costs
+and benefits of sexual communal motivation for couples coping with
+vulvodynia. *Health Psychology*, *36*(8), 819–827.
+<https://doi.org/10.1037/hea0000470>
+
+</div>
+
+<div id="ref-Nash-2014" class="csl-entry">
+
+Nash, J. C. (2014). On best practice optimization methods in R. *Journal
+of Statistical Software*, *60*(2).
+<https://doi.org/10.18637/jss.v060.i02>
+
+</div>
+
 <div id="ref-Neale-Hunter-Pritikin-etal-2016" class="csl-entry">
 
 Neale, M. C., Hunter, M. D., Pritikin, J. N., Zahery, M., Brick, T. R.,
@@ -1470,6 +1899,14 @@ Research*, *53*(3), 375–402.
 
 </div>
 
+<div id="ref-ORourke-MacKinnon-2015" class="csl-entry">
+
+O’Rourke, H. P., & MacKinnon, D. P. (2015). When the test of mediation
+is more powerful than the test of the total effect. *Behavior Research
+Methods*, *47*(2), 424–442. <https://doi.org/10.3758/s13428-014-0481-z>
+
+</div>
+
 <div id="ref-ORourke-MacKinnon-2018" class="csl-entry">
 
 O’Rourke, H. P., & MacKinnon, D. P. (2018). Reasons for testing
@@ -1480,12 +1917,32 @@ on Alcohol and Drugs*, *79*(2), 171–181.
 
 </div>
 
+<div id="ref-Odgaard-Fowler-2010" class="csl-entry">
+
+Odgaard, E. C., & Fowler, R. L. (2010). Confidence intervals for effect
+sizes: Compliance and clinical significance in the
+<span class="nocase">Journal of Consulting and Clinical
+Psychology</span>. *Journal of Consulting and Clinical Psychology*,
+*78*(3), 287–297. <https://doi.org/10.1037/a0019294>
+
+</div>
+
 <div id="ref-Odgers-Russell-2017" class="csl-entry">
 
 Odgers, C. L., & Russell, M. A. (2017). Violence exposure is associated
 with adolescents’ same- and next-day mental health symptoms. *Journal of
 Child Psychology and Psychiatry*, *58*(12), 1310–1318.
 <https://doi.org/10.1111/jcpp.12763>
+
+</div>
+
+<div id="ref-OlveraAstivia-Zumbo-2015" class="csl-entry">
+
+Olvera Astivia, O. L., & Zumbo, B. D. (2015). A cautionary note on the
+use of the Vale and Maurelli method to generate multivariate, nonnormal
+data for simulation purposes. *Educational and Psychological
+Measurement*, *75*(4), 541–567.
+<https://doi.org/10.1177/0013164414548894>
 
 </div>
 
@@ -1514,6 +1971,24 @@ Ou, L., Hunter, M. D., & Chow, S.-M. (2019). What’s for
 <span class="nocase">dynr</span>: A package for linear and nonlinear
 dynamic modeling in R. *The R Journal*, *11*(1), 91.
 <https://doi.org/10.32614/rj-2019-012>
+
+</div>
+
+<div id="ref-Padilla-Divers-2016" class="csl-entry">
+
+Padilla, M. A., & Divers, J. (2016). A comparison of composite
+reliability estimators: Coefficient omega confidence intervals in the
+current literature. *Educational and Psychological Measurement*,
+*76*(3), 436–453. <https://doi.org/10.1177/0013164415593776>
+
+</div>
+
+<div id="ref-Padilla-Divers-Newton-2012" class="csl-entry">
+
+Padilla, M. A., Divers, J., & Newton, M. (2012). Coefficient alpha
+bootstrap confidence interval under nonnormality. *Applied Psychological
+Measurement*, *36*(5), 331–348.
+<https://doi.org/10.1177/0146621612445470>
 
 </div>
 
@@ -1551,6 +2026,23 @@ P. (2015). Updating in working memory predicts greater emotion
 reactivity to and facilitated recovery from negative emotion-eliciting
 stimuli. *Frontiers in Psychology*, *6*.
 <https://doi.org/10.3389/fpsyg.2015.00372>
+
+</div>
+
+<div id="ref-Pek-Wu-2015" class="csl-entry">
+
+Pek, J., & Wu, H. (2015). Profile likelihood-based confidence intervals
+and regions for structural equation models. *Psychometrika*, *80*(4),
+1123–1145. <https://doi.org/10.1007/s11336-015-9461-1>
+
+</div>
+
+<div id="ref-Peng-Chen-Chiang-etal-2013" class="csl-entry">
+
+Peng, C.-Y. J., Chen, L.-T., Chiang, H.-M., & Chiang, Y.-C. (2013). The
+impact of APA and AERA guidelines on effect size reporting. *Educational
+Psychology Review*, *25*(2), 157–209.
+<https://doi.org/10.1007/s10648-013-9218-2>
 
 </div>
 
@@ -1617,6 +2109,16 @@ structural equation modeling: An efficient evaluation strategy.
 
 </div>
 
+<div id="ref-Pritikin-Rappaport-Neale-2017" class="csl-entry">
+
+Pritikin, J. N., Rappaport, L. M., & Neale, M. C. (2017).
+Likelihood-based confidence intervals for a parameter with an upper or
+lower bound. *Structural Equation Modeling: A Multidisciplinary
+Journal*, *24*(3), 395–401.
+<https://doi.org/10.1080/10705511.2016.1275969>
+
+</div>
+
 <div id="ref-Ram-Conroy-Pincus-etal-2014" class="csl-entry">
 
 Ram, N., Conroy, D. E., Pincus, A. L., Lorek, A., Rebar, A., Roche, M.
@@ -1671,6 +2173,13 @@ structural equation modeling. *Journal of Statistical Software*,
 
 </div>
 
+<div id="ref-Rusch-Zeileis-2014" class="csl-entry">
+
+Rusch, T., & Zeileis, A. (2014). Discussion. *International Statistical
+Review*, *82*(3), 361–367. <https://doi.org/10.1111/insr.12062>
+
+</div>
+
 <div id="ref-Rush-Rast-Almeida-etal-2019" class="csl-entry">
 
 Rush, J., Rast, P., Almeida, D. M., & Hofer, S. M. (2019). Modeling
@@ -1696,6 +2205,15 @@ Sacks, J. J., Gonzales, K. R., Bouchery, E. E., Tomedi, L. E., & Brewer,
 R. D. (2015). 2010 national and state costs of excessive alcohol
 consumption. *American Journal of Preventive Medicine*, *49*(5),
 e73–e79. <https://doi.org/10.1016/j.amepre.2015.05.031>
+
+</div>
+
+<div id="ref-Savalei-2014" class="csl-entry">
+
+Savalei, V. (2014). Understanding robust corrections in structural
+equation modeling. *Structural Equation Modeling: A Multidisciplinary
+Journal*, *21*(1), 149–160.
+<https://doi.org/10.1080/10705511.2013.824793>
 
 </div>
 
@@ -1831,6 +2349,15 @@ of Mathematical Sociology*, *36*(1), 22–43.
 
 </div>
 
+<div id="ref-Sirota-Kostopoulou-Round-etal-2017" class="csl-entry">
+
+Sirota, M., Kostopoulou, O., Round, T., & Samaranayaka, S. (2017).
+Prevalence and alternative explanations influence cancer diagnosis: An
+experimental study with physicians. *Health Psychology*, *36*(5),
+477–485. <https://doi.org/10.1037/hea0000461>
+
+</div>
+
 <div id="ref-Sjoerds-deWit-vandenBrink-etal-2013" class="csl-entry">
 
 <span class="nocase">Sjoerds, Z., de Wit, S., van den Brink, W.,
@@ -1851,11 +2378,43 @@ disorders. *Current Psychiatry Reports*, *21*(7).
 
 </div>
 
+<div id="ref-Song-Zhang-2014" class="csl-entry">
+
+Song, C., & Zhang, H. (2014). Discussion. *International Statistical
+Review*, *82*(3), 359–361. <https://doi.org/10.1111/insr.12060>
+
+</div>
+
 <div id="ref-Song-Ferrer-2012" class="csl-entry">
 
 Song, H., & Ferrer, E. (2012). Bayesian estimation of random coefficient
 dynamic factor models. *Multivariate Behavioral Research*, *47*(1),
 26–60. <https://doi.org/10.1080/00273171.2012.640593>
+
+</div>
+
+<div id="ref-Strobl-2014" class="csl-entry">
+
+Strobl, C. (2014). Discussion. *International Statistical Review*,
+*82*(3), 349–352. <https://doi.org/10.1111/insr.12059>
+
+</div>
+
+<div id="ref-Sun-Pan-Wang-2010" class="csl-entry">
+
+Sun, S., Pan, W., & Wang, L. L. (2010). A comprehensive review of effect
+size reporting and interpreting practices in academic journals in
+education and psychology. *Journal of Educational Psychology*, *102*(4),
+989–1004. <https://doi.org/10.1037/a0019507>
+
+</div>
+
+<div id="ref-Szucs-Ioannidis-2017" class="csl-entry">
+
+Szucs, D., & Ioannidis, J. P. A. (2017). When null hypothesis
+significance testing is unsuitable for research: A reassessment.
+*Frontiers in Human Neuroscience*, *11*(2017).
+<https://doi.org/10.3389/fnhum.2017.00390>
 
 </div>
 
@@ -1868,12 +2427,31 @@ time-varying effect model for intensive longitudinal data.
 
 </div>
 
+<div id="ref-Tang-Cheung-2016" class="csl-entry">
+
+Tang, R. W., & Cheung, M. W.-L. (2016). Testing IB theories with
+meta-analytic structural equation modeling: The TSSEM approach and the
+univariate-$r$ approach. *Review of International Business and
+Strategy*, *26*(4), 472–492. <https://doi.org/10.1108/ribs-04-2016-0022>
+
+</div>
+
 <div id="ref-Taylor-MacKinnon-2012" class="csl-entry">
 
 Taylor, A. B., & MacKinnon, D. P. (2012). Four applications of
 permutation methods to testing a single-mediator model. *Behavior
 Research Methods*, *44*(3), 806–844.
 <https://doi.org/10.3758/s13428-011-0181-x>
+
+</div>
+
+<div id="ref-Thompson-Anderson-Hearps-etal-2017" class="csl-entry">
+
+Thompson, E. J., Anderson, V. A., Hearps, S. J. C., McCarthy, M. C.,
+Mihalopoulos, C., Nicholson, J. M., Rayner, M., & Muscara, F. (2017).
+Posttraumatic stress symptom severity and health service utilization in
+trauma-exposed parents. *Health Psychology*, *36*(8), 779–786.
+<https://doi.org/10.1037/hea0000476>
 
 </div>
 
@@ -1912,6 +2490,13 @@ Review of Clinical Psychology*, *9*(1), 151–176.
 
 </div>
 
+<div id="ref-Tsagris-Papadakis-2018" class="csl-entry">
+
+Tsagris, M., & Papadakis, M. (2018). *Taking R to its limits: 70+ tips*.
+PeerJ Preprints. <https://doi.org/10.7287/peerj.preprints.26605v1>
+
+</div>
+
 <div id="ref-Ugille-Moeyaert-Beretvas-etal-2012" class="csl-entry">
 
 Ugille, M., Moeyaert, M., Beretvas, S. N., Ferron, J., & Van den
@@ -1926,6 +2511,16 @@ experimental designs: A simulation study. *Behavior Research Methods*,
 Usami, S., Murayama, K., & Hamaker, E. L. (2019). A unified framework of
 longitudinal models to examine reciprocal relations. *Psychological
 Methods*, *24*(5), 637–657. <https://doi.org/10.1037/met0000210>
+
+</div>
+
+<div id="ref-Valente-Gonzalez-Miocevic-etal-2016" class="csl-entry">
+
+Valente, M. J., Gonzalez, O., Miočević, M., & MacKinnon, D. P. (2016). A
+note on testing mediated effects in structural equation models:
+Reconciling past and current research on the performance of the test of
+joint significance. *Educational and Psychological Measurement*,
+*76*(6), 889–911. <https://doi.org/10.1177/0013164415618992>
 
 </div>
 
@@ -1960,6 +2555,14 @@ analysis for Markov chain Monte Carlo. *Biometrika*, *106*(2), 321–337.
 Ver Hoef, J. M. (2012). Who invented the delta method? *The American
 Statistician*, *66*(2), 124–127.
 <https://doi.org/10.1080/00031305.2012.687494>
+
+</div>
+
+<div id="ref-Vittinghoff-Neilands-2015" class="csl-entry">
+
+Vittinghoff, E., & Neilands, T. B. (2015). Sample size for joint testing
+of indirect effects. *Prevention Science*, *16*(8), 1128–1135.
+<https://doi.org/10.1007/s11121-014-0528-5>
 
 </div>
 
@@ -2025,6 +2628,14 @@ within-person effects with longitudinal data using multilevel models.
 
 </div>
 
+<div id="ref-White-Royston-Wood-2011" class="csl-entry">
+
+White, I. R., Royston, P., & Wood, A. M. (2011). Multiple imputation
+using chained equations: Issues and guidance for practice. *Statistics
+in Medicine*, *30*(4), 377–399. <https://doi.org/10.1002/sim.4067>
+
+</div>
+
 <div id="ref-Wichers-Groot-Psychosystems-etal-2016" class="csl-entry">
 
 Wichers, M., Groot, P. C., Psychosystems, ESM Group, & EWS Group.
@@ -2051,12 +2662,28 @@ Review*, *21*(3), 253–277. <https://doi.org/10.1177/1088868316652279>
 
 </div>
 
+<div id="ref-Wu-Neale-2012" class="csl-entry">
+
+Wu, H., & Neale, M. C. (2012). Adjusted confidence intervals for a
+bounded parameter. *Behavior Genetics*, *42*(6), 886–898.
+<https://doi.org/10.1007/s10519-012-9560-z>
+
+</div>
+
 <div id="ref-Wu-Jia-2013" class="csl-entry">
 
 Wu, W., & Jia, F. (2013). A new procedure to test mediation with missing
 data through nonparametric bootstrapping and multiple imputation.
 *Multivariate Behavioral Research*, *48*(5), 663–691.
 <https://doi.org/10.1080/00273171.2013.816235>
+
+</div>
+
+<div id="ref-Yan-Genton-2019" class="csl-entry">
+
+Yan, Y., & Genton, M. G. (2019). The Tukey $g$-and-$h$ distribution.
+*Significance*, *16*(3), 12–13.
+<https://doi.org/10.1111/j.1740-9713.2019.01273.x>
 
 </div>
 
@@ -2083,6 +2710,15 @@ psychosocial health risk factors of social networking addiction.
 Yuan, K.-H., & Chan, W. (2011). Biases and standard errors of
 standardized regression coefficients. *Psychometrika*, *76*(4), 670–690.
 <https://doi.org/10.1007/s11336-011-9224-6>
+
+</div>
+
+<div id="ref-Yuan-Chan-2016" class="csl-entry">
+
+Yuan, K.-H., & Chan, W. (2016). Measurement invariance via multigroup
+SEM: Issues and solutions with chi-square-difference tests.
+*Psychological Methods*, *21*(3), 405–426.
+<https://doi.org/10.1037/met0000080>
 
 </div>
 
