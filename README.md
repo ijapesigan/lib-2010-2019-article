@@ -1,7 +1,7 @@
 lib-2010-2019-article
 ================
 Ivan Jacob Agaloos Pesigan
-2026-12-08 20:13:50
+2026-12-12 16:37:27
 
 <!-- README.md is generated from .setup/readme/README.Rmd. Please edit that file -->
 
@@ -198,7 +198,7 @@ analysis of clinical data. *Assessment*, *23*(4), 447–458.
 
 Bernardo, A. B. I., Wang, T. Y., Pesigan, I. J. A., & Yeung, S. S.
 (2017). Pathways from collectivist coping to life satisfaction among
-chinese: The roles of locus-of-hope. *Personality and Individual
+Chinese: The roles of locus-of-hope. *Personality and Individual
 Differences*, *106*, 253–256.
 <https://doi.org/10.1016/j.paid.2016.10.059>
 
@@ -2784,6 +2784,15 @@ Brief Young Adult Alcohol Consequences Questionnaire (B-YAACQ).
 Zhang, Z., & Wang, L. (2013). Methods for mediation analysis with
 missing data. *Psychometrika*, *78*(1), 154–184.
 <https://doi.org/10.1007/s11336-012-9301-5>
+
+</div>
+
+<div id="ref-Zygalakis-2011" class="csl-entry">
+
+Zygalakis, K. C. (2011). On the existence and the applications of
+modified equations for stochastic differential equations. *SIAM Journal
+on Scientific Computing*, *33*(1), 102–130.
+<https://doi.org/10.1137/090762336>
 
 </div>
 
