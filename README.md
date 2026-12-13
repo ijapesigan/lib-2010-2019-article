@@ -1,7 +1,7 @@
 lib-2010-2019-article
 ================
 Ivan Jacob Agaloos Pesigan
-2026-12-12 16:42:00
+2026-12-13 04:30:19
 
 <!-- README.md is generated from .setup/readme/README.Rmd. Please edit that file -->
 
@@ -424,6 +424,15 @@ R. H. (2013). Is resilience only skin deep?: Rural African Americans’
 socioeconomic status-related risk and competence in preadolescence and
 psychological adjustment and allostatic load at age 19. *Psychological
 Science*, *24*(7), 1285–1293. <https://doi.org/10.1177/0956797612471954>
+
+</div>
+
+<div id="ref-Brose-Schmiedek-Koval-etal-2015" class="csl-entry">
+
+Brose, A., Schmiedek, F., Koval, P., & Kuppens, P. (2015). Emotional
+inertia contributes to depressive symptoms beyond perseverative
+thinking. *Cognition and Emotion*, *29*(3), 527–538.
+<https://doi.org/10.1080/02699931.2014.916252>
 
 </div>
 
@@ -1254,6 +1263,17 @@ Alcohol and Drugs*, *78*(4), 540–548.
 
 </div>
 
+<div id="ref-Hohn-MenneLothmann-Peeters-etal-2013" class="csl-entry">
+
+<span class="nocase">Höhn, P., Menne-Lothmann, C., Peeters, F.,
+Nicolson, N. A., Jacobs, N., Derom, C., Thiery, E., van Os, J., &
+Wichers, M.</span> (2013). Moment-to-moment transfer of positive
+emotions in daily life predicts future course of depression in both
+general population and patient samples. *PLoS ONE*, *8*(9), e75655.
+<https://doi.org/10.1371/journal.pone.0075655>
+
+</div>
+
 <div id="ref-Hollenstein-2015" class="csl-entry">
 
 Hollenstein, T. (2015). This time, it’s real: Affective flexibility,
@@ -1482,6 +1502,15 @@ Kossakowski, J. J., Groot, P. C., Haslbeck, J. M. B., Borsboom, D., &
 Wichers, M. (2017). Data from ’Critical slowing down as a personalized
 early warning signal for depression’. *Journal of Open Psychology Data*,
 *5*. <https://doi.org/10.5334/jopd.29>
+
+</div>
+
+<div id="ref-Koval-Brose-Pe-etal-2015" class="csl-entry">
+
+Koval, P., Brose, A., Pe, M. L., Houben, M., Erbas, Y., Champagne, D., &
+Kuppens, P. (2015). Emotional inertia and external events: The roles of
+exposure, reactivity, and recovery. *Emotion*, *15*(5), 625–636.
+<https://doi.org/10.1037/emo0000059>
 
 </div>
 
@@ -1775,6 +1804,14 @@ sharing in psychology. *American Psychologist*, *73*(2), 111–125.
 
 </div>
 
+<div id="ref-Masten-Cicchetti-2010" class="csl-entry">
+
+Masten, A. S., & Cicchetti, D. (2010). Developmental cascades.
+*Development and Psychopathology*, *22*(3), 491–495.
+<https://doi.org/10.1017/s0954579410000222>
+
+</div>
+
 <div id="ref-Maxwell-Cole-Mitchell-2011" class="csl-entry">
 
 Maxwell, S. E., Cole, D. A., & Mitchell, M. A. (2011). Bias in
@@ -1943,6 +1980,16 @@ use of the Vale and Maurelli method to generate multivariate, nonnormal
 data for simulation purposes. *Educational and Psychological
 Measurement*, *75*(4), 541–567.
 <https://doi.org/10.1177/0013164414548894>
+
+</div>
+
+<div id="ref-Ong-Burrow-2018" class="csl-entry">
+
+Ong, A. D., & Burrow, A. L. (2018). Affective reactivity to daily racial
+discrimination as a prospective predictor of depressive symptoms in
+African American graduate and postgraduate students. *Development and
+Psychopathology*, *30*(5), 1649–1659.
+<https://doi.org/10.1017/s0954579418000950>
 
 </div>
 
@@ -2293,6 +2340,13 @@ size, from PROC MIXED. *Frontiers in Psychology*, *3*.
 
 </div>
 
+<div id="ref-Shmueli-2010" class="csl-entry">
+
+Shmueli, G. (2010). To explain or to predict? *Statistical Science*,
+*25*(3), 289–310. <https://doi.org/10.1214/10-sts330>
+
+</div>
+
 <div id="ref-Shrout-2011" class="csl-entry">
 
 Shrout, P. E. (2011). Commentary: Mediation analysis, causal process,
@@ -2461,6 +2515,16 @@ Thompson, R. J., Kuppens, P., Mata, J., Jaeggi, S. M., Buschkuehl, M.,
 Jonides, J., & Gotlib, I. H. (2015). Emotional clarity as a function of
 neuroticism and major depressive disorder. *Emotion*, *15*(5), 615–624.
 <https://doi.org/10.1037/emo0000067>
+
+</div>
+
+<div id="ref-Thompson-Mata-Jaeggi-etal-2012" class="csl-entry">
+
+Thompson, R. J., Mata, J., Jaeggi, S. M., Buschkuehl, M., Jonides, J., &
+Gotlib, I. H. (2012). The everyday emotional experience of adults with
+major depressive disorder: Examining emotional instability, inertia, and
+reactivity. *Journal of Abnormal Psychology*, *121*(4), 819–829.
+<https://doi.org/10.1037/a0027978>
 
 </div>
 
