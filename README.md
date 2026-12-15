@@ -1,7 +1,7 @@
 lib-2010-2019-article
 ================
 Ivan Jacob Agaloos Pesigan
-2026-12-13 04:39:26
+2026-12-15 20:07:24
 
 <!-- README.md is generated from .setup/readme/README.Rmd. Please edit that file -->
 
@@ -436,6 +436,15 @@ thinking. *Cognition and Emotion*, *29*(3), 527–538.
 
 </div>
 
+<div id="ref-Bulteel-Tuerlinckx-Brose-etal-2016" class="csl-entry">
+
+Bulteel, K., Tuerlinckx, F., Brose, A., & Ceulemans, E. (2016).
+Clustering vector autoregressive models: Capturing qualitative
+differences in within-person dynamics. *Frontiers in Psychology*, *7*.
+<https://doi.org/10.3389/fpsyg.2016.01540>
+
+</div>
+
 <div id="ref-Cabrieto-Adolf-Tuerlinckx-etal-2018" class="csl-entry">
 
 Cabrieto, J., Adolf, J., Tuerlinckx, F., Kuppens, P., & Ceulemans, E.
@@ -443,6 +452,15 @@ Cabrieto, J., Adolf, J., Tuerlinckx, F., Kuppens, P., & Ceulemans, E.
 system via change point detection and regime switching models.
 *Scientific Reports*, *8*(1), 15637.
 <https://doi.org/10.1038/s41598-018-33819-8>
+
+</div>
+
+<div id="ref-Cannas-Arpino-2019" class="csl-entry">
+
+Cannas, M., & Arpino, B. (2019). A comparison of machine learning
+algorithms and covariate balance measures for propensity score matching
+and weighting. *Biometrical Journal*, *61*(4), 1049–1072.
+<https://doi.org/10.1002/bimj.201800132>
 
 </div>
 
@@ -579,6 +597,15 @@ split/analyze/meta-analyze approach. *Frontiers in Psychology*,
 
 </div>
 
+<div id="ref-Chow-Grimm-Filteau-etal-2013" class="csl-entry">
+
+Chow, S.-M., Grimm, K. J., Filteau, G., Dolan, C. V., & McArdle, J. J.
+(2013). Regime-switching bivariate dual change score model.
+*Multivariate Behavioral Research*, *48*(4), 463–502.
+<https://doi.org/10.1080/00273171.2013.787870>
+
+</div>
+
 <div id="ref-Chow-Ho-Hamaker-etal-2010" class="csl-entry">
 
 Chow, S.-M., Ho, M. R., Hamaker, E. L., & Dolan, C. V. (2010).
@@ -586,6 +613,16 @@ Equivalence and differences between structural equation modeling and
 state-space modeling techniques. *Structural Equation Modeling: A
 Multidisciplinary Journal*, *17*(2), 303–332.
 <https://doi.org/10.1080/10705511003661553>
+
+</div>
+
+<div id="ref-Chow-Ou-Ciptadi-etal-2018" class="csl-entry">
+
+Chow, S.-M., Ou, L., Ciptadi, A., Prince, E. B., You, D., Hunter, M. D.,
+Rehg, J. M., Rozga, A., & Messinger, D. S. (2018). Representing sudden
+shifts in intensive dyadic interaction data using differential equation
+models with regime switching. *Psychometrika*, *83*(2), 476–510.
+<https://doi.org/10.1007/s11336-018-9605-1>
 
 </div>
 
@@ -670,6 +707,15 @@ population. *Child & Youth Care Forum*, *44*(2), 159–174.
 
 Cumming, G. (2014). The new statistics: Why and how. *Psychological
 Science*, *25*(1), 7–29. <https://doi.org/10.1177/0956797613504966>
+
+</div>
+
+<div id="ref-Curi-Converse-Hajewski-etal-2019" class="csl-entry">
+
+Curi, M., Converse, G. A., Hajewski, J., & Oliveira, S. (2019).
+Interpretable variational autoencoders for cognitive models. *2019
+International Joint Conference on Neural Networks (IJCNN)*, 1–8.
+<https://doi.org/10.1109/ijcnn.2019.8852333>
 
 </div>
 
@@ -1291,6 +1337,14 @@ meta-analysis. *Psychological Bulletin*, *141*(4), 901–930.
 
 </div>
 
+<div id="ref-Howe-Cain-Hogan-2015" class="csl-entry">
+
+Howe, C. J., Cain, L. E., & Hogan, J. W. (2015). Are all biases missing
+data problems? *Current Epidemiology Reports*, *2*(3), 162–171.
+<https://doi.org/10.1007/s40471-015-0050-8>
+
+</div>
+
 <div id="ref-Hunter-2018" class="csl-entry">
 
 Hunter, M. D. (2018). State space modeling in an open source, modular,
@@ -1630,6 +1684,14 @@ Practices in Psychological Science*, *1*(2), 259–269.
 
 Lall, R. (2016). How multiple imputation makes a difference. *Political
 Analysis*, *24*(4), 414–433. <https://doi.org/10.1093/pan/mpw020>
+
+</div>
+
+<div id="ref-Lang-Little-2018" class="csl-entry">
+
+Lang, K. M., & Little, T. D. (2018). Principled missing data treatments.
+*Prevention Science*, *19*(3), 284–294.
+<https://doi.org/10.1007/s11121-016-0644-5>
 
 </div>
 
@@ -2606,6 +2668,14 @@ equation modeling. *Psychological Methods*, *23*(2), 363–388.
 
 </div>
 
+<div id="ref-VanderWeele-2016" class="csl-entry">
+
+VanderWeele, T. J. (2016). Mediation analysis: A practitioner’s guide.
+*Annual Review of Public Health*, *37*(1), 17–32.
+<https://doi.org/10.1146/annurev-publhealth-032315-021402>
+
+</div>
+
 <div id="ref-Vats-Flegal-Jones-2019" class="csl-entry">
 
 Vats, D., Flegal, J. M., & Jones, G. L. (2019). Multivariate output
@@ -2751,6 +2821,15 @@ Yan, Y., & Genton, M. G. (2019). The Tukey $g$-and-$h$ distribution.
 
 </div>
 
+<div id="ref-Yang-Chow-2010" class="csl-entry">
+
+Yang, M., & Chow, S.-M. (2010). Using state-space model with regime
+switching to represent the dynamics of facial electromyography (EMG)
+data. *Psychometrika*, *75*(4), 744–771.
+<https://doi.org/10.1007/s11336-010-9176-2>
+
+</div>
+
 <div id="ref-Yu-Pesigan-Zhang-etal-2019" class="csl-entry">
 
 Yu, S. M., Pesigan, I. J. A., Zhang, M. X., & Wu, A. M. S. (2019).
@@ -2814,6 +2893,15 @@ drinking games participation and alcohol-related problems in a
 multiethnic sample of college students: Do gender and ethnicity matter?
 *Addictive Behaviors*, *41*, 112–116.
 <https://doi.org/10.1016/j.addbeh.2014.10.002>
+
+</div>
+
+<div id="ref-Zhang-Lemoine-Mitchell-2018" class="csl-entry">
+
+Zhang, B. H., Lemoine, B., & Mitchell, M. (2018). Mitigating unwanted
+biases with adversarial learning. *Proceedings of the 2018 AAAI/ACM
+Conference on AI, Ethics, and Society*, 335–340.
+<https://doi.org/10.1145/3278721.3278779>
 
 </div>
 

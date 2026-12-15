@@ -657,6 +657,18 @@
   publisher = {Informa UK Limited},
 }
 
+@Article{Bulteel-Tuerlinckx-Brose-etal-2016,
+  author = {Kirsten Bulteel and Francis Tuerlinckx and Annette Brose and Eva Ceulemans},
+  date = {2016-10},
+  journaltitle = {Frontiers in Psychology},
+  title = {Clustering vector autoregressive models: Capturing qualitative differences in within-person dynamics},
+  doi = {10.3389/fpsyg.2016.01540},
+  issn = {1664-1078},
+  volume = {7},
+  abstract = {In psychology, studying multivariate dynamical processes within a person is gaining ground. An increasingly often used method is vector autoregressive (VAR) modeling, in which each variable is regressed on all variables (including itself) at the previous time points. This approach reveals the temporal dynamics of a system of related variables across time. A follow-up question is how to analyze data of multiple persons in order to grasp similarities and individual differences in within-person dynamics. We focus on the case where these differences are qualitative in nature, implying that subgroups of persons can be identified. We present a method that clusters persons according to their VAR regression weights, and simultaneously fits a shared VAR model to all persons within a cluster. The performance of the algorithm is evaluated in a simulation study. Moreover, the method is illustrated by applying it to multivariate time series data on depression-related symptoms of young women.},
+  publisher = {Frontiers Media SA},
+}
+
 @Article{Cabrieto-Adolf-Tuerlinckx-etal-2018,
   author = {Jedelyn Cabrieto and Janne Adolf and Francis Tuerlinckx and Peter Kuppens and Eva Ceulemans},
   date = {2018-10},
@@ -669,6 +681,20 @@
   volume = {8},
   abstract = {Long-lived simultaneous changes in the autodependency of dynamic system variables characterize crucial events as epileptic seizures and volcanic eruptions and are expected to precede psychiatric conditions. To understand and predict such phenomena, methods are needed that detect such changes in multivariate time series. We put forward two methods: First, we propose KCP-AR, a novel adaptation of the general-purpose KCP (Kernel Change Point) method. Whereas KCP is implemented on the raw data and does not shed light on which parameter changed, KCP-AR is applied to the running autocorrelations, allowing to focus on changes in this parameter. Second, we revisit the regime switching AR(1) approach and propose to fit models wherein only the parameters capturing autodependency differ across the regimes. We perform a simulation study comparing both methods: KCP-AR outperforms regime switching AR(1) when variables are uncorrelated, while the latter is more reliable when multicolinearity is severe. Regime switching AR(1), however, may yield recurrent switches even when the change is long-lived. We discuss an application to psychopathology data where we investigate whether emotional inertia -the autodependency of affective states- changes before a relapse into depression.},
   publisher = {Springer Science and Business Media LLC},
+}
+
+@Article{Cannas-Arpino-2019,
+  author = {Massimo Cannas and Bruno Arpino},
+  date = {2019-07},
+  journaltitle = {Biometrical Journal},
+  title = {A comparison of machine learning algorithms and covariate balance measures for propensity score matching and weighting},
+  doi = {10.1002/bimj.201800132},
+  issn = {0323-3847},
+  number = {4},
+  pages = {1049--1072},
+  volume = {61},
+  abstract = {Propensity score matching (PSM) and propensity score weighting (PSW) are popular tools to estimate causal effects in observational studies. We address two open issues: how to estimate propensity scores and assess covariate balance. Using simulations, we compare the performance of PSM and PSW based on logistic regression and machine learning algorithms (CART; Bagging; Boosting; Random Forest; Neural Networks; naive Bayes). Additionally, we consider several measures of covariate balance (Absolute Standardized Average Mean (ASAM) with and without interactions; measures based on the quantile-quantile plots; ratio between variances of propensity scores; area under the curve (AUC)) and assess their ability in predicting the bias of PSM and PSW estimators. We also investigate the importance of tuning of machine learning parameters in the context of propensity score methods. Two simulation designs are employed. In the first, the generating processes are inspired to birth register data used to assess the effect of labor induction on the occurrence of caesarean section. The second exploits more general generating mechanisms. Overall, among the different techniques, random forests performed the best, especially in PSW. Logistic regression and neural networks also showed an excellent performance similar to that of random forests. As for covariate balance, the simplest and commonly used metric, the ASAM, showed a strong correlation with the bias of causal effects estimators. Our findings suggest that researchers should aim at obtaining an ASAM lower than 10\% for as many variables as possible. In the empirical study we found that labor induction had a small and not statistically significant impact on caesarean section.},
+  publisher = {Wiley},
 }
 
 @Article{Carpenter-Gelman-Hoffman-etal-2017,
@@ -879,6 +905,20 @@
   annotation = {meta-analysis, meta-analysis-sem},
 }
 
+@Article{Chow-Grimm-Filteau-etal-2013,
+  author = {Sy-Miin Chow and Kevin J. Grimm and Guillaume Filteau and Conor V. Dolan and John J. McArdle},
+  date = {2013-07},
+  journaltitle = {Multivariate Behavioral Research},
+  title = {Regime-switching bivariate dual change score model},
+  doi = {10.1080/00273171.2013.787870},
+  issn = {1532-7906},
+  number = {4},
+  pages = {463--502},
+  volume = {48},
+  abstract = {Mixture structural equation model with regime switching (MSEM-RS) provides one possible way of representing over-time heterogeneities in dynamic processes by allowing a system to manifest qualitatively or quantitatively distinct change processes conditional on the latent ``regime'' the system is in at a particular time point. Unlike standard mixture structural equation models such as growth mixture models, MSEM-RS allows individuals to transition between latent classes over time. This class of models, often referred to as regime-switching models in the time series and econometric applications, can be specified as regime-switching mixture structural equation models when the number of repeated measures involved is not large. We illustrate the empirical utility of such models using one special case-a regime-switching bivariate dual change score model in which two growth processes are allowed to manifest regime-dependent coupling relations with one another. The proposed model is illustrated using a set of longitudinal reading and arithmetic performance data from the Early Childhood Longitudinal Study, Kindergarten Class of 1998-99 study (ECLS-K; U.S. Department of Education, National Center for Education Statistics, 2010).},
+  publisher = {Informa UK Limited},
+}
+
 @Article{Chow-Ho-Hamaker-etal-2010,
   author = {Sy-Miin Chow and Moon-ho R. Ho and Ellen L. Hamaker and Conor V. Dolan},
   date = {2010-04},
@@ -891,6 +931,20 @@
   abstract = {State-space modeling techniques have been compared to structural equation modeling (SEM) techniques in various contexts but their unique strengths have often been overshadowed by their similarities to SEM. In this article, we provide a comprehensive discussion of these 2 approaches' similarities and differences through analytic comparisons and numerical simulations, with a focus on their use in representing intraindividual dynamics and interindividual differences. To demonstrate the respective strengths and weaknesses of the 2 approaches in representing these 2 aspects, we simulated data under (a) a cross-sectional common factor model, (b) a latent difference score model with random effects in intercept and slope, and (c) a bivariate dynamic factor analysis model with auto- and cross-regression parameters. Possible ways in which SEM and state-space modeling can be utilized as complementary tools in representing human developmental and other related processes are discussed.},
   publisher = {Informa UK Limited},
   annotation = {ild, sem, ssm},
+}
+
+@Article{Chow-Ou-Ciptadi-etal-2018,
+  author = {Sy-Miin Chow and Lu Ou and Arridhana Ciptadi and Emily B. Prince and Dongjun You and Michael D. Hunter and James M. Rehg and Agata Rozga and Daniel S. Messinger},
+  date = {2018-06},
+  journaltitle = {Psychometrika},
+  title = {Representing sudden shifts in intensive dyadic interaction data using differential equation models with regime switching},
+  doi = {10.1007/s11336-018-9605-1},
+  issn = {1860-0980},
+  number = {2},
+  pages = {476--510},
+  volume = {83},
+  abstract = {A growing number of social scientists have turned to differential equations as a tool for capturing the dynamic interdependence among a system of variables. Current tools for fitting differential equation models do not provide a straightforward mechanism for diagnosing evidence for qualitative shifts in dynamics, nor do they provide ways of identifying the timing and possible determinants of such shifts. In this paper, we discuss regime-switching differential equation models, a novel modeling framework for representing abrupt changes in a system of differential equation models. Estimation was performed by combining the Kim filter (Kim and Nelson State-space models with regime switching: classical and Gibbs-sampling approaches with applications, MIT Press, Cambridge, 1999) and a numerical differential equation solver that can handle both ordinary and stochastic differential equations. The proposed approach was motivated by the need to represent discrete shifts in the movement dynamics of n = 29 \documentclass[12pt]{minimal} \usepackage{amsmath} \usepackage{wasysym} \usepackage{amsfonts} \usepackage{amssymb} \usepackage{amsbsy} \usepackage{mathrsfs} \usepackage{upgreek} \setlength{\oddsidemargin}{-69pt} \begin{document}$$n= 29$$\end{document} mother--infant dyads during the Strange Situation Procedure (SSP), a behavioral assessment where the infant is separated from and reunited with the mother twice. We illustrate the utility of a novel regime-switching differential equation model in representing children's tendency to exhibit shifts between the goal of staying close to their mothers and intermittent interest in moving away from their mothers to explore the room during the SSP. Results from empirical model fitting were supplemented with a Monte Carlo simulation study to evaluate the use of information criterion measures to diagnose sudden shifts in dynamics.},
+  publisher = {Springer Science and Business Media LLC},
 }
 
 @Article{Chow-Witkiewitz-Grasman-etal-2015,
@@ -1033,6 +1087,16 @@
   volume = {25},
   abstract = {We need to make substantial changes to how we conduct research. First, in response to heightened concern that our published research literature is incomplete and untrustworthy, we need new requirements to ensure research integrity. These include prespecification of studies whenever possible, avoidance of selection and other inappropriate data-analytic practices, complete reporting, and encouragement of replication. Second, in response to renewed recognition of the severe flaws of null-hypothesis significance testing (NHST), we need to shift from reliance on NHST to estimation and other preferred techniques. The new statistics refers to recommended practices, including estimation based on effect sizes, confidence intervals, and meta-analysis. The techniques are not new, but adopting them widely would be new for many researchers, as well as highly beneficial. This article explains why the new statistics are important and offers guidance for their use. It describes an eight-step new-statistics strategy for research with integrity, which starts with formulation of research questions in estimation terms, has no place for NHST, and is aimed at building a cumulative quantitative discipline.},
   publisher = {SAGE Publications},
+}
+
+@Article{Curi-Converse-Hajewski-etal-2019,
+  author = {Mariana Curi and Geoffrey A. Converse and Jeff Hajewski and Suely Oliveira},
+  date = {2019-07},
+  journaltitle = {2019 International Joint Conference on Neural Networks ({IJCNN})},
+  title = {Interpretable variational autoencoders for cognitive models},
+  doi = {10.1109/ijcnn.2019.8852333},
+  pages = {1--8},
+  abstract = {One of the most used methodologies in the field of education assessment is Item Response Theory (IRT). In this work, we propose the use of a novel Variational Autoencoder (VAE) architecture for a multidimensional IRT model. Our approach combines the advantages of the IRT model while allowing us to model high latent trait dimensions, previously unattainable in prior work. Additionally, it has the advantage of interpretability in the domain of educational assessment. Our experiments show that, given enough data, the new model is competitive with the state-of-the-art methods with respect to predictive power and is much faster in runtime performance. In our experiments, we achieve competitive results on a sample size 20$\times$ larger in a runtime that is 40$\times$ faster than the state-of-the-art model.},
 }
 
 @Article{Curran-Bauer-2011,
@@ -1976,6 +2040,20 @@ system, canonicality, nuclear reactor noise analysis},
   publisher = {American Psychological Association (APA)},
 }
 
+@Article{Howe-Cain-Hogan-2015,
+  author = {Chanelle J. Howe and Lauren E. Cain and Joseph W. Hogan},
+  date = {2015-09},
+  journaltitle = {Current Epidemiology Reports},
+  title = {Are all biases missing data problems?},
+  doi = {10.1007/s40471-015-0050-8},
+  issn = {2196-2995},
+  number = {3},
+  pages = {162--171},
+  volume = {2},
+  abstract = {Estimating causal effects is a frequent goal of epidemiologic studies. Traditionally, there have been three established systematic threats to consistent estimation of causal effects. These three threats are bias due to confounders, selection, and measurement error. Confounding, selection, and measurement bias have typically been characterized as distinct types of biases. However, each of these biases can also be characterized as missing data problems that can be addressed with missing data solutions. Here we describe how the aforementioned systematic threats arise from missing data as well as review methods and their related assumptions for reducing each bias type. We also link the assumptions made by the reviewed methods to the missing completely at random (MCAR) and missing at random (MAR) assumptions made in the missing data framework that allow for valid inferences to be made based on the observed, incomplete data.},
+  publisher = {Springer Science and Business Media LLC},
+}
+
 @Article{Hunter-2018,
   author = {Michael D. Hunter},
   date = {2018-03},
@@ -2516,6 +2594,20 @@ system, canonicality, nuclear reactor noise analysis},
   abstract = {Political scientists increasingly recognize that multiple imputation represents a superior strategy for analyzing missing data to the widely used method of listwise deletion. However, there has been little systematic investigation of how multiple imputation affects existing empirical knowledge in the discipline. This article presents the first large-scale examination of the empirical effects of substituting multiple imputation for listwise deletion in political science. The examination focuses on research in the major subfield of comparative and international political economy (CIPE) as an illustrative example. Specifically, I use multiple imputation to reanalyze the results of almost every quantitative CIPE study published during a recent five-year period in International Organization and World Politics , two of the leading subfield journals in CIPE. The outcome is striking: in almost half of the studies, key results ``disappear'' (by conventional statistical standards) when reanalyzed.},
   publisher = {Cambridge University Press (CUP)},
   annotation = {missing, missing-mi},
+}
+
+@Article{Lang-Little-2018,
+  author = {Kyle M. Lang and Todd D. Little},
+  date = {2018-04},
+  journaltitle = {Prevention Science},
+  title = {Principled missing data treatments},
+  doi = {10.1007/s11121-016-0644-5},
+  issn = {1573-6695},
+  number = {3},
+  pages = {284--294},
+  volume = {19},
+  abstract = {We review a number of issues regarding missing data treatments for intervention and prevention researchers. Many of the common missing data practices in prevention research are still, unfortunately, ill-advised (e.g., use of listwise and pairwise deletion, insufficient use of auxiliary variables). Our goal is to promote better practice in the handling of missing data. We review the current state of missing data methodology and recent missing data reporting in prevention research. We describe antiquated, ad hoc missing data treatments and discuss their limitations. We discuss two modern, principled missing data treatments: multiple imputation and full information maximum likelihood, and we offer practical tips on how to best employ these methods in prevention research. The principled missing data treatments that we discuss are couched in terms of how they improve causal and statistical inference in the prevention sciences. Our recommendations are firmly grounded in missing data theory and well-validated statistical principles for handling the missing data issues that are ubiquitous in biosocial and prevention research. We augment our broad survey of missing data analysis with references to more exhaustive resources.},
+  publisher = {Springer Science and Business Media LLC},
 }
 
 @Article{Lee-Kim-Neblett-2017,
@@ -4005,6 +4097,20 @@ system, canonicality, nuclear reactor noise analysis},
   keywords = {MICE, multiple imputation, chained equations, fully conditional specification, Gibbs sampler, predictor selection, passive imputation, R},
 }
 
+@Article{VanderWeele-2016,
+  author = {Tyler J. VanderWeele},
+  date = {2016-03},
+  journaltitle = {Annual Review of Public Health},
+  title = {Mediation analysis: A practitioner's guide},
+  doi = {10.1146/annurev-publhealth-032315-021402},
+  issn = {0163-7525},
+  number = {1},
+  pages = {17--32},
+  volume = {37},
+  abstract = {This article provides an overview of recent developments in mediation analysis, that is, analyses used to assess the relative magnitude of different pathways and mechanisms by which an exposure may affect an outcome. Traditional approaches to mediation in the biomedical and social sciences are described. Attention is given to the confounding assumptions required for a causal interpretation of direct and indirect effect estimates. Methods from the causal inference literature to conduct mediation in the presence of exposure-mediator interactions, binary outcomes, binary mediators, and case-control study designs are presented. Sensitivity analysis techniques for unmeasured confounding and measurement error are introduced. Discussion is given to extensions to time-to-event outcomes and multiple mediators. Further flexible modeling strategies arising from the precise counterfactual definitions of direct and indirect effects are also described. The focus throughout is on methodology that is easily implementable in practice across a broad range of potential applications.},
+  publisher = {Annual Reviews},
+}
+
 @Article{vanErp-Mulder-Oberski-2018,
   author = {Sara {van Erp} and Joris Mulder and Daniel L. Oberski},
   date = {2018-06},
@@ -4257,6 +4363,20 @@ system, canonicality, nuclear reactor noise analysis},
   annotation = {simulation, simulation-nonnormal},
 }
 
+@Article{Yang-Chow-2010,
+  author = {Manshu Yang and Sy-Miin Chow},
+  date = {2010-12},
+  journaltitle = {Psychometrika},
+  title = {Using state-space model with regime switching to represent the dynamics of facial electromyography ({EMG}) data},
+  doi = {10.1007/s11336-010-9176-2},
+  issn = {1860-0980},
+  number = {4},
+  pages = {744--771},
+  volume = {75},
+  abstract = {Facial electromyography (EMG) is a useful physiological measure for detecting subtle affective changes in real time. A time series of EMG data contains bursts of electrical activity that increase in magnitude when the pertinent facial muscles are activated. Whereas previous methods for detecting EMG activation are often based on deterministic or externally imposed thresholds, we used regime-switching models to probabilistically classify each individual's time series into latent ``regimes'' characterized by similar error variance and dynamic patterns. We also allowed the association between EMG signals and self-reported affect ratings to vary between regimes and found that the relationship between these two markers did in fact vary over time. The potential utility of using regime-switching models to detect activation patterns in EMG data and to summarize the temporal characteristics of EMG activities is discussed.},
+  publisher = {Springer Science and Business Media LLC},
+}
+
 @Article{Yu-Pesigan-Zhang-etal-2019,
   author = {Shu M. Yu and Ivan Jacob Agaloos Pesigan and Meng Xuan Zhang and Anise M. S. Wu},
   date = {2019-05},
@@ -4382,6 +4502,16 @@ system, canonicality, nuclear reactor noise analysis},
   volume = {45},
   abstract = {Dynamic factor analysis summarizes changes in scores on a battery of manifest variables over repeated measurements in terms of a time series in a substantially smaller number of latent factors. Algebraic formulae for standard errors of parameter estimates are more difficult to obtain than in the usual intersubject factor analysis because of the interdependence of successive observations. Bootstrap methods can fill this need, however. The standard bootstrap of individual timepoints is not appropriate because it destroys their order in time and consequently gives incorrect standard error estimates. Two bootstrap procedures that are appropriate for dynamic factor analysis are described. The moving block bootstrap breaks down the original time series into blocks and draws samples of blocks instead of individual timepoints. A parametric bootstrap is essentially a Monte Carlo study in which the population parameters are taken to be estimates obtained from the available sample. These bootstrap procedures are demonstrated using 103 days of affective mood self-ratings from a pregnant woman, 90 days of personality self-ratings from a psychology freshman, and a simulation study.},
   publisher = {Informa UK Limited},
+}
+
+@Article{Zhang-Lemoine-Mitchell-2018,
+  author = {Brian Hu Zhang and Blake Lemoine and Margaret Mitchell},
+  date = {2018-12},
+  journaltitle = {Proceedings of the 2018 {AAAI/ACM} Conference on {AI}, Ethics, and Society},
+  title = {Mitigating unwanted biases with adversarial learning},
+  doi = {10.1145/3278721.3278779},
+  pages = {335--340},
+  abstract = {Machine learning is a tool for building models that accurately represent input training data. When undesired biases concerning demographic groups are in the training data, well-trained models will reflect those biases. We present a framework for mitigating such biases by including a variable for the group of interest and simultaneously learning a predictor and an adversary. The input to the network X, here text or census data, produces a prediction Y, such as an analogy completion or income bracket, while the adversary tries to model a protected variable Z, here gender or zip code. The objective is to maximize the predictors ability to predict Y while minimizing the adversary's ability to predict Z. Applied to analogy completion, this method results in accurate predictions that exhibit less evidence of stereotyping Z. When applied to a classification task using the UCI Adult (Census) Dataset, it results in a predictive model that does not lose much accuracy while achieving very close to equality of odds (Hardt, et al., 2016). The method is flexible and applicable to multiple definitions of fairness as well as a wide range of gradient-based learning models, including both regression and classification tasks.},
 }
 
 @Article{Zhang-Pesigan-Kahler-etal-2019,
