@@ -1,7 +1,7 @@
 lib-2010-2019-article
 ================
 Ivan Jacob Agaloos Pesigan
-2026-12-18 00:24:26
+2026-12-24 02:00:29
 
 <!-- README.md is generated from .setup/readme/README.Rmd. Please edit that file -->
 
@@ -243,6 +243,14 @@ Blanca, M. J., Arnau, J., Lopez-Montiel, D., Bono, R., & Bendayan, R.
 Blanca, M. J., Alarcón, R., & Bono, R. (2018). Current practices in data
 analysis procedures in psychology: What has changed? *Frontiers in
 Psychology*, *9*(2018). <https://doi.org/10.3389/fpsyg.2018.02558>
+
+</div>
+
+<div id="ref-Boca-Pfeiffer-Sampson-2017" class="csl-entry">
+
+Boca, S. M., Pfeiffer, R. M., & Sampson, J. N. (2017). Multivariate
+meta-analysis with an increasing number of parameters. *Biometrical
+Journal*, *59*(3), 496–510. <https://doi.org/10.1002/bimj.201600013>
 
 </div>
 
@@ -509,6 +517,14 @@ equation modeling, and their synthesis in neuroimaging data analysis.
 
 </div>
 
+<div id="ref-Chen-Fang-2019" class="csl-entry">
+
+Chen, Q., & Fang, Z. (2019). Inference on functionals under first order
+degeneracy. *Journal of Econometrics*, *210*(2), 459–481.
+<https://doi.org/10.1016/j.jeconom.2019.01.011>
+
+</div>
+
 <div id="ref-Cheung-2010" class="csl-entry">
 
 Cheung, M. W.-L. (2010). Fixed-effects meta-analyses as multiple-group
@@ -664,6 +680,15 @@ Ciampi, A. (2014). Discussion. *International Statistical Review*,
 Clapp, J. D., Madden, D. R., Mooney, D. D., & Dahlquist, K. E. (2017).
 Examining the social ecology of a bar-crawl: An exploratory pilot study.
 *PLOS ONE*, *12*(9). <https://doi.org/10.1371/journal.pone.0185238>
+
+</div>
+
+<div id="ref-Cohn-Fredrickson-2010" class="csl-entry">
+
+Cohn, M. A., & Fredrickson, B. L. (2010). In search of durable positive
+psychology interventions: Predictors and consequences of long-term
+positive behavior change. *The Journal of Positive Psychology*, *5*(5),
+355–366. <https://doi.org/10.1080/17439760.2010.508883>
 
 </div>
 
@@ -828,6 +853,16 @@ Psychological Measurement*, *76*(5), 741–770.
 Devlieger, I., & Rosseel, Y. (2017). Factor score path analysis: An
 alternative for SEM? *Methodology*, *13*(Supplement 1), 31–38.
 <https://doi.org/10.1027/1614-2241/a000130>
+
+</div>
+
+<div id="ref-Dmitrieva-Almeida-Dmitrieva-etal-2013" class="csl-entry">
+
+Dmitrieva, N. O., Almeida, D. M., Dmitrieva, J., Loken, E., & Pieper, C.
+F. (2013). A day-centered approach to modeling cortisol: Diurnal
+cortisol profiles and their associations among U.S. adults.
+*Psychoneuroendocrinology*, *38*(10), 2354–2365.
+<https://doi.org/10.1016/j.psyneuen.2013.05.003>
 
 </div>
 
@@ -1106,6 +1141,23 @@ analyses. *Frontiers in Psychology*, *6*.
 
 </div>
 
+<div id="ref-Gasparrini-Armstrong-Kenward-2012" class="csl-entry">
+
+Gasparrini, A., Armstrong, B., & Kenward, M. G. (2012). Multivariate
+meta-analysis for non-linear and other multi-parameter associations.
+*Statistics in Medicine*, *31*(29), 3821–3839.
+<https://doi.org/10.1002/sim.5471>
+
+</div>
+
+<div id="ref-Gates-Liu-2016" class="csl-entry">
+
+Gates, K. M., & Liu, S. (2016). Methods for quantifying patterns of
+dynamic interactions in dyads. *Assessment*, *23*(4), 459–471.
+<https://doi.org/10.1177/1073191116641508>
+
+</div>
+
 <div id="ref-Gates-Molenaar-2012" class="csl-entry">
 
 Gates, K. M., & Molenaar, P. C. M. (2012). Group search algorithm
@@ -1150,6 +1202,17 @@ Gistelinck, F., & Loeys, T. (2019). The actor-partner interdependence
 model for longitudinal dyadic data: An implementation in the SEM
 framework. *Structural Equation Modeling: A Multidisciplinary Journal*,
 *26*(3), 329–347. <https://doi.org/10.1080/10705511.2018.1527223>
+
+</div>
+
+<div id="ref-Golden-Sanchez-DeSantis-etal-2014" class="csl-entry">
+
+Golden, S. H., Sánchez, B. N., DeSantis, A. S., Wu, M., Castro, C.,
+Seeman, T. E., Tadros, S., Shrager, S., & Diez Roux, A. V. (2014).
+Salivary cortisol protocol adherence and reliability by
+socio-demographic features: The <span class="nocase">Multi-Ethnic Study
+of Atherosclerosis</span>. *Psychoneuroendocrinology*, *43*(2014),
+30–40. <https://doi.org/10.1016/j.psyneuen.2014.01.025>
 
 </div>
 
@@ -1244,6 +1307,15 @@ Directions in Psychological Science*, *26*(1), 10–15.
 
 </div>
 
+<div id="ref-Han-Kim-Burr-2018" class="csl-entry">
+
+Han, S. H., Kim, K., & Burr, J. A. (2018). Stress-buffering effects of
+volunteering on salivary cortisol: Results from a daily diary study.
+*Social Science & Medicine*, *201*, 120–126.
+<https://doi.org/10.1016/j.socscimed.2018.02.011>
+
+</div>
+
 <div id="ref-Harlow-Korendijk-Hamaker-etal-2013" class="csl-entry">
 
 Harlow, L. L., Korendijk, E., Hamaker, E. L., Hox, J., & Duerr, S. R.
@@ -1276,6 +1348,16 @@ in Medicine*, *31*(27), 3328–3336. <https://doi.org/10.1002/sim.5338>
 Hedges, L. V., & Olkin, I. (2016). Overlap between treatment and control
 distributions as an effect size measure in experiments. *Psychological
 Methods*, *21*(1), 61–68. <https://doi.org/10.1037/met0000042>
+
+</div>
+
+<div id="ref-Helm-Ram-Cole-etal-2016" class="csl-entry">
+
+Helm, J. L., Ram, N., Cole, P. M., & Chow, S.-M. (2016). Modeling
+self-regulation as a process using a multiple time-scale multiphase
+latent basis growth model. *Structural Equation Modeling: A
+Multidisciplinary Journal*, *23*(5), 635–648.
+<https://doi.org/10.1080/10705511.2016.1178580>
 
 </div>
 
@@ -1342,6 +1424,15 @@ meta-analysis. *Psychological Bulletin*, *141*(4), 901–930.
 Howe, C. J., Cain, L. E., & Hogan, J. W. (2015). Are all biases missing
 data problems? *Current Epidemiology Reports*, *2*(3), 162–171.
 <https://doi.org/10.1007/s40471-015-0050-8>
+
+</div>
+
+<div id="ref-Hoyt-Ehrlich-Cham-etal-2016" class="csl-entry">
+
+Hoyt, L. T., Ehrlich, K. B., Cham, H., & Adam, E. K. (2016). Balancing
+scientific accuracy and participant burden: Testing the impact of
+sampling intensity on diurnal cortisol indices. *Stress*, *19*(5),
+476–485. <https://doi.org/10.1080/10253890.2016.1206884>
 
 </div>
 
@@ -1415,6 +1506,15 @@ of between-study heterogeneity in multivariate meta-analyses.
 
 </div>
 
+<div id="ref-Jackson-White-Riley-2013" class="csl-entry">
+
+Jackson, D., White, I. R., & Riley, R. D. (2013). A matrix-based method
+of moments for fitting the multivariate random effects model for
+meta-analysis and meta-regression. *Biometrical Journal*, *55*(2),
+231–245. <https://doi.org/10.1002/bimj.201200152>
+
+</div>
+
 <div id="ref-Jensen-Turk-2014" class="csl-entry">
 
 Jensen, M. P., & Turk, D. C. (2014). Contributions of psychology to the
@@ -1485,6 +1585,17 @@ Kaplan, R. M., Fang, Z., & Kirby, J. (2017). Educational attainment and
 health outcomes: Data from the Medical Expenditures Panel Survey.
 *Health Psychology*, *36*(6), 598–608.
 <https://doi.org/10.1037/hea0000431>
+
+</div>
+
+<div id="ref-Karlamangla-Friedman-Seeman-etal-2013" class="csl-entry">
+
+Karlamangla, A. S., Friedman, E. M., Seeman, T. E., Stawski, R. S., &
+Almeida, D. M. (2013). Daytime trajectories of cortisol: Demographic and
+socioeconomic differences—findings from the
+<span class="nocase">National Study of Daily Experiences</span>.
+*Psychoneuroendocrinology*, *38*(11), 2585–2597.
+<https://doi.org/10.1016/j.psyneuen.2013.06.010>
 
 </div>
 
@@ -1600,6 +1711,16 @@ Kuiper, R. M., & Ryan, O. (2018). Drawing conclusions from cross-lagged
 relationships: Re-considering the role of the time-interval. *Structural
 Equation Modeling: A Multidisciplinary Journal*, *25*(5), 809–823.
 <https://doi.org/10.1080/10705511.2018.1431046>
+
+</div>
+
+<div id="ref-Kumari-Shipley-Stafford-etal-2011" class="csl-entry">
+
+Kumari, M., Shipley, M., Stafford, M., & Kivimaki, M. (2011).
+Association of diurnal patterns in salivary cortisol with all-cause and
+cardiovascular mortality: Findings from the Whitehall II study. *The
+Journal of Clinical Endocrinology & Metabolism*, *96*(5), 1478–1485.
+<https://doi.org/10.1210/jc.2010-2137>
 
 </div>
 
@@ -1782,6 +1903,15 @@ Accuracy in parameter estimates at the population and individual levels.
 
 </div>
 
+<div id="ref-Liu-Zhou-Palumbo-etal-2016" class="csl-entry">
+
+Liu, S., Zhou, Y., Palumbo, R., & Wang, J.-L. (2016). Dynamical
+correlation: A new method for quantifying synchrony with multivariate
+intensive longitudinal data. *Psychological Methods*, *21*(3), 291–308.
+<https://doi.org/10.1037/met0000071>
+
+</div>
+
 <div id="ref-Loeys-Moerkerke-Vansteelandt-2015" class="csl-entry">
 
 Loeys, T., Moerkerke, B., & Vansteelandt, S. (2015). A cautionary note
@@ -1823,6 +1953,16 @@ Statistics*, *46*(12), 2254–2288.
 
 </div>
 
+<div id="ref-Lu-Chow-Ram-etal-2019" class="csl-entry">
+
+Lu, Z.-H., Chow, S.-M., Ram, N., & Cole, P. M. (2019). Zero-inflated
+regime-switching stochastic differential equation models for highly
+unbalanced multivariate, multi-subject time-series data.
+*Psychometrika*, *84*(2), 611–645.
+<https://doi.org/10.1007/s11336-019-09664-7>
+
+</div>
+
 <div id="ref-Magnan-Cameron-2017" class="csl-entry">
 
 Magnan, R. E., & Cameron, L. D. (2017). A cross-sectional investigation
@@ -1847,6 +1987,16 @@ Mair, P., Satorra, A., & Bentler, P. M. (2012). Generating nonnormal
 multivariate data using copulas: Applications to SEM. *Multivariate
 Behavioral Research*, *47*(4), 547–565.
 <https://doi.org/10.1080/00273171.2012.692629>
+
+</div>
+
+<div id="ref-Major-LeNguyen-Lundberg-etal-2018" class="csl-entry">
+
+Major, B. C., Le Nguyen, K. D., Lundberg, K. B., & Fredrickson, B. L.
+(2018). Well-being correlates of perceived positivity resonance:
+Evidence from trait and episode-level assessments. *Personality and
+Social Psychology Bulletin*, *44*(12), 1631–1647.
+<https://doi.org/10.1177/0146167218771324>
 
 </div>
 
@@ -1897,6 +2047,28 @@ Computational Statistics*, *2*(6), 695–703.
 Merkel, D. (2014). Docker: Lightweight Linux containers for consistent
 development and deployment. *Linux Journal*, *2014*(239), 2.
 <https://www.linuxjournal.com/content/docker-lightweight-linux-containers-consistent-development-and-deployment>
+
+</div>
+
+<div id="ref-Miller-Plessow-Rauh-etal-2013" class="csl-entry">
+
+Miller, R., Plessow, F., Rauh, M., Gröschl, M., & Kirschbaum, C. (2013).
+Comparison of salivary cortisol as measured by different immunoassays
+and tandem mass spectrometry. *Psychoneuroendocrinology*, *38*(1),
+50–57. <https://doi.org/10.1016/j.psyneuen.2012.04.019>
+
+</div>
+
+<div id="ref-Miller-Stalder-Jarczok-etal-2016" class="csl-entry">
+
+Miller, R., Stalder, T., Jarczok, M., Almeida, D. M., Badrick, E.,
+Bartels, M., Boomsma, D. I., Coe, C. L., Dekker, M. C. J., Donzella, B.,
+Fischer, J. E., Gunnar, M. R., Kumari, M., Lederbogen, F., Power, C.,
+Ryff, C. D., Subramanian, S. V., Tiemeier, H., Watamura, S. E., &
+Kirschbaum, C. (2016). The CIRCORT database: Reference ranges and
+seasonal changes in diurnal salivary cortisol derived from a
+meta-dataset comprised of 15 field studies. *Psychoneuroendocrinology*,
+*73*(2016), 16–23. <https://doi.org/10.1016/j.psyneuen.2016.07.201>
 
 </div>
 
@@ -2035,6 +2207,16 @@ Child Psychology and Psychiatry*, *58*(12), 1310–1318.
 
 </div>
 
+<div id="ref-Okun-Krafty-Buysse-etal-2010" class="csl-entry">
+
+Okun, M. L., Krafty, R. T., Buysse, D. J., Monk, T. H., Reynolds, C. F.,
+Begley, A., & Hall, M. (2010). What constitutes too long of a delay?
+Determining the cortisol awakening response (CAR) using self-report and
+PSG-assessed wake time. *Psychoneuroendocrinology*, *35*(3), 460–468.
+<https://doi.org/10.1016/j.psyneuen.2009.08.017>
+
+</div>
+
 <div id="ref-OlveraAstivia-Zumbo-2015" class="csl-entry">
 
 Olvera Astivia, O. L., & Zumbo, B. D. (2015). A cautionary note on the
@@ -2080,6 +2262,14 @@ Ou, L., Hunter, M. D., & Chow, S.-M. (2019). What’s for
 <span class="nocase">dynr</span>: A package for linear and nonlinear
 dynamic modeling in R. *The R Journal*, *11*(1), 91.
 <https://doi.org/10.32614/rj-2019-012>
+
+</div>
+
+<div id="ref-Owen-Wang-2016" class="csl-entry">
+
+Owen, A. B., & Wang, J. (2016). Bi-cross-validation for factor analysis.
+*Statistical Science*, *31*(1), 119–139.
+<https://doi.org/10.1214/15-sts539>
 
 </div>
 
@@ -2256,6 +2446,14 @@ for assessing mediation? *Multivariate Behavioral Research*, *46*(5),
 
 </div>
 
+<div id="ref-Rice-Fredrickson-2017" class="csl-entry">
+
+Rice, E. L., & Fredrickson, B. L. (2017). Of passions and positive
+spontaneous thoughts. *Cognitive Therapy and Research*, *41*(3),
+350–361. <https://doi.org/10.1007/s10608-016-9755-3>
+
+</div>
+
 <div id="ref-Roache-KarnsWright-Goros-etal-2019" class="csl-entry">
 
 Roache, J. D., Karns-Wright, T. E., Goros, M., Hill-Kapturczak, N.,
@@ -2271,6 +2469,16 @@ alcohol concentration (TAC) data to detect low-level drinking.
 Rosopa, P. J., Schaffer, M. M., & Schroeder, A. N. (2013). Managing
 heteroscedasticity in general linear models. *Psychological Methods*,
 *18*(3), 335–351. <https://doi.org/10.1037/a0032553>
+
+</div>
+
+<div id="ref-Ross-Murphy-Adam-etal-2014" class="csl-entry">
+
+Ross, K. M., Murphy, M. L. M., Adam, E. K., Chen, E., & Miller, G. E.
+(2014). How stable are diurnal cortisol activity indices in healthy
+individuals? Evidence from three multi-wave studies.
+*Psychoneuroendocrinology*, *39*(2014), 184–193.
+<https://doi.org/10.1016/j.psyneuen.2013.09.016>
 
 </div>
 
@@ -2392,6 +2600,16 @@ modeling. *Frontiers in Psychology*, *6*.
 
 </div>
 
+<div id="ref-Segerstrom-Boggero-Smith-etal-2014" class="csl-entry">
+
+Segerstrom, S. C., Boggero, I. A., Smith, G. T., & Sephton, S. E.
+(2014). Variability and reliability of diurnal cortisol in younger and
+older adults: Implications for design decisions.
+*Psychoneuroendocrinology*, *49*(2014), 299–309.
+<https://doi.org/10.1016/j.psyneuen.2014.07.022>
+
+</div>
+
 <div id="ref-Selya-Rose-Dierker-etal-2012" class="csl-entry">
 
 Selya, A. S., Rose, J. S., Dierker, L. C., Hedeker, D., & Mermelstein,
@@ -2465,6 +2683,16 @@ of Mathematical Sociology*, *36*(1), 22–43.
 
 </div>
 
+<div id="ref-SinghManoux-Dugravot-Elbaz-etal-2014" class="csl-entry">
+
+Singh-Manoux, A., Dugravot, A., Elbaz, A., Shipley, M., Kivimaki, M., &
+Kumari, M. (2014). No evidence of a longitudinal association between
+diurnal cortisol patterns and cognition. *Neurobiology of Aging*,
+*35*(10), 2239–2245.
+<https://doi.org/10.1016/j.neurobiolaging.2014.03.015>
+
+</div>
+
 <div id="ref-Sirota-Kostopoulou-Round-etal-2017" class="csl-entry">
 
 Sirota, M., Kostopoulou, O., Round, T., & Samaranayaka, S. (2017).
@@ -2506,6 +2734,38 @@ Review*, *82*(3), 359–361. <https://doi.org/10.1111/insr.12060>
 Song, H., & Ferrer, E. (2012). Bayesian estimation of random coefficient
 dynamic factor models. *Multivariate Behavioral Research*, *47*(1),
 26–60. <https://doi.org/10.1080/00273171.2012.640593>
+
+</div>
+
+<div id="ref-Stalder-Kirschbaum-Kudielka-etal-2016" class="csl-entry">
+
+Stalder, T., Kirschbaum, C., Kudielka, B. M., Adam, E. K., Pruessner, J.
+C., Wüst, S., Dockray, S., Smyth, N., Evans, P., Hellhammer, D. H.,
+Miller, R., Wetherell, M. A., Lupien, S. J., & Clow, A. (2016).
+Assessment of the cortisol awakening response: Expert consensus
+guidelines. *Psychoneuroendocrinology*, *63*(2016), 414–432.
+<https://doi.org/10.1016/j.psyneuen.2015.10.010>
+
+</div>
+
+<div id="ref-Stawski-Almeida-Lachman-etal-2011" class="csl-entry">
+
+Stawski, R. S., Almeida, D. M., Lachman, M. E., Tun, P. A., Rosnick, C.
+B., & Seeman, T. (2011). Associations between cognitive function and
+naturally occurring daily cortisol during middle adulthood: Timing is
+everything. *The Journals of Gerontology Series B: Psychological
+Sciences and Social Sciences*, *66*(Supplement 1), i71–i81.
+<https://doi.org/10.1093/geronb/gbq094>
+
+</div>
+
+<div id="ref-Stawski-Cichy-Piazza-etal-2013" class="csl-entry">
+
+Stawski, R. S., Cichy, K. E., Piazza, J. R., & Almeida, D. M. (2013).
+Associations among daily stressors and salivary cortisol: Findings from
+the <span class="nocase">National Study of Daily Experiences</span>.
+*Psychoneuroendocrinology*, *38*(11), 2654–2665.
+<https://doi.org/10.1016/j.psyneuen.2013.06.023>
 
 </div>
 
@@ -2759,6 +3019,16 @@ Wang, L., & Maxwell, S. E. (2015). On disaggregating between-person and
 within-person effects with longitudinal data using multilevel models.
 *Psychological Methods*, *20*(1), 63–83.
 <https://doi.org/10.1037/met0000030>
+
+</div>
+
+<div id="ref-Wang-Sanchez-Golden-etal-2014" class="csl-entry">
+
+Wang, X., Sánchez, B. N., Golden, S. H., Shrager, S., Kirschbaum, C.,
+Karlamangla, A. S., Seeman, T. E., & Diez Roux, A. V. (2014). Stability
+and predictors of change in salivary cortisol measures over six years:
+MESA. *Psychoneuroendocrinology*, *49*(2014), 310–320.
+<https://doi.org/10.1016/j.psyneuen.2014.07.024>
 
 </div>
 
