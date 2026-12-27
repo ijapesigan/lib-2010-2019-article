@@ -1,7 +1,7 @@
 lib-2010-2019-article
 ================
 Ivan Jacob Agaloos Pesigan
-2026-12-24 02:04:48
+2026-12-27 06:37:39
 
 <!-- README.md is generated from .setup/readme/README.Rmd. Please edit that file -->
 
@@ -56,6 +56,16 @@ Algina, J., Keselman, H. J., & Penfield, R. D. (2010). Confidence
 intervals for squared semipartial correlation coefficients: The effect
 of nonnormality. *Educational and Psychological Measurement*, *70*(6),
 926–940. <https://doi.org/10.1177/0013164410379335>
+
+</div>
+
+<div id="ref-AlMohy-Higham-Relton-2013" class="csl-entry">
+
+Al-Mohy, A. H., Higham, N. J., & Relton, S. D. (2013). Computing the
+<span class="nocase">Fr<span class="nocase">é</span>chet</span>
+derivative of the matrix logarithm and estimating the condition number.
+*SIAM Journal on Scientific Computing*, *35*(4), C394–C410.
+<https://doi.org/10.1137/120885991>
 
 </div>
 
