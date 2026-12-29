@@ -1,7 +1,7 @@
 lib-2010-2019-article
 ================
 Ivan Jacob Agaloos Pesigan
-2026-12-27 06:46:46
+2026-12-29 05:49:31
 
 <!-- README.md is generated from .setup/readme/README.Rmd. Please edit that file -->
 
@@ -169,6 +169,15 @@ clinical care. *Addiction*, *110*(1), 1–3.
 
 </div>
 
+<div id="ref-Barrett-Farewell-Siannis-etal-2012" class="csl-entry">
+
+Barrett, J. K., Farewell, V. T., Siannis, F., Tierney, J., & Higgins, J.
+P. T. (2012). Two-stage meta-analysis of survival data from individual
+participants using percentile ratios. *Statistics in Medicine*,
+*31*(30), 4296–4308. <https://doi.org/10.1002/sim.5516>
+
+</div>
+
 <div id="ref-Bates-Machler-Bolker-etal-2015" class="csl-entry">
 
 Bates, D., Mächler, M., Bolker, B., & Walker, S. (2015). Fitting linear
@@ -211,6 +220,15 @@ Bernardo, A. B. I., Wang, T. Y., Pesigan, I. J. A., & Yeung, S. S.
 Chinese: The roles of locus-of-hope. *Personality and Individual
 Differences*, *106*, 253–256.
 <https://doi.org/10.1016/j.paid.2016.10.059>
+
+</div>
+
+<div id="ref-Berry-Willoughby-2017" class="csl-entry">
+
+Berry, D., & Willoughby, M. T. (2017). On the practical interpretability
+of cross-lagged panel models: Rethinking a developmental workhorse.
+*Child Development*, *88*(4), 1186–1206.
+<https://doi.org/10.1111/cdev.12660>
 
 </div>
 
@@ -454,12 +472,30 @@ thinking. *Cognition and Emotion*, *29*(3), 527–538.
 
 </div>
 
+<div id="ref-Bryant-Satorra-2012" class="csl-entry">
+
+Bryant, F. B., & Satorra, A. (2012). Principles and practice of scaled
+difference chi-square testing. *Structural Equation Modeling: A
+Multidisciplinary Journal*, *19*(3), 372–398.
+<https://doi.org/10.1080/10705511.2012.687671>
+
+</div>
+
 <div id="ref-Bulteel-Tuerlinckx-Brose-etal-2016" class="csl-entry">
 
 Bulteel, K., Tuerlinckx, F., Brose, A., & Ceulemans, E. (2016).
 Clustering vector autoregressive models: Capturing qualitative
 differences in within-person dynamics. *Frontiers in Psychology*, *7*.
 <https://doi.org/10.3389/fpsyg.2016.01540>
+
+</div>
+
+<div id="ref-Burke-Ensor-Riley-2017" class="csl-entry">
+
+Burke, D. L., Ensor, J., & Riley, R. D. (2017). Meta-analysis using
+individual participant data: One-stage and two-stage approaches, and why
+they may differ. *Statistics in Medicine*, *36*(5), 855–875.
+<https://doi.org/10.1002/sim.7141>
 
 </div>
 
@@ -882,6 +918,15 @@ Doñamayor, N., Strelchuk, D., Baek, K., Banca, P., & Voon, V. (2018).
 The involuntary nature of binge drinking: Goal directedness and
 awareness of intention. *Addiction Biology*, *23*(1), 515–526.
 <https://doi.org/10.1111/adb.12505>
+
+</div>
+
+<div id="ref-Doronin-Maiboroda-2015" class="csl-entry">
+
+Doronin, O., & Maiboroda, R. (2015). GEE estimators in mixture model
+with varying concentrations. *Acta Universitatis Lodziensis. Folia
+Oeconomica*, *3*(314), 15–22.
+<https://doi.org/10.18778/0208-6018.314.03>
 
 </div>
 
@@ -1387,6 +1432,16 @@ Hesterberg, T. C. (2015). What teachers should know about the bootstrap:
 Resampling in the undergraduate statistics curriculum. *The American
 Statistician*, *69*(4), 371–386.
 <https://doi.org/10.1080/00031305.2015.1089789>
+
+</div>
+
+<div id="ref-HigginsBiddle-Babor-2018" class="csl-entry">
+
+Higgins-Biddle, J. C., & Babor, T. F. (2018). A review of the Alcohol
+Use Disorders Identification Test (AUDIT), AUDIT-C, and USAUDIT for
+screening in the United States: Past issues and future directions. *The
+American Journal of Drug and Alcohol Abuse*, *44*(6), 578–586.
+<https://doi.org/10.1080/00952990.2018.1456545>
 
 </div>
 
@@ -2124,6 +2179,15 @@ Behavioral Research*, *52*(2), 242–258.
 Moneta, A., Chlaß, N., Entner, D., & Hoyer, P. (2011). Causal search in
 structural vector autoregressive models. *Journal of Machine Learning
 Research - Proceedings Track*, *12*, 95–114.
+
+</div>
+
+<div id="ref-Montoya-Hayes-2017" class="csl-entry">
+
+Montoya, A. K., & Hayes, A. F. (2017). Two-condition within-participant
+statistical mediation analysis: A path-analytic framework.
+*Psychological Methods*, *22*(1), 6–27.
+<https://doi.org/10.1037/met0000086>
 
 </div>
 
@@ -2902,11 +2966,40 @@ experimental designs: A simulation study. *Behavior Research Methods*,
 
 </div>
 
+<div id="ref-Usami-Hayes-McArdle-2015" class="csl-entry">
+
+Usami, S., Hayes, T., & McArdle, J. J. (2015). On the mathematical
+relationship between latent change score and autoregressive cross-lagged
+factor approaches: Cautions for inferring causal relationship between
+variables. *Multivariate Behavioral Research*, *50*(6), 676–687.
+<https://doi.org/10.1080/00273171.2015.1079696>
+
+</div>
+
+<div id="ref-Usami-Hayes-McArdle-2016" class="csl-entry">
+
+Usami, S., Hayes, T., & McArdle, J. J. (2016). Inferring longitudinal
+relationships between variables: Model selection between the latent
+change score and autoregressive cross-lagged factor models. *Structural
+Equation Modeling: A Multidisciplinary Journal*, *23*(3), 331–342.
+<https://doi.org/10.1080/10705511.2015.1066680>
+
+</div>
+
 <div id="ref-Usami-Murayama-Hamaker-2019" class="csl-entry">
 
 Usami, S., Murayama, K., & Hamaker, E. L. (2019). A unified framework of
 longitudinal models to examine reciprocal relations. *Psychological
 Methods*, *24*(5), 637–657. <https://doi.org/10.1037/met0000210>
+
+</div>
+
+<div id="ref-Vadivelu-Kai-Kodumudi-etal-2017" class="csl-entry">
+
+Vadivelu, N., Kai, A. M., Kodumudi, G., Babayan, K., Fontes, M., & Burg,
+M. M. (2017). Pain and psychology—a reciprocal relationship. *Ochsner
+Journal*, *17*(2), 173–180.
+<https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5472077>
 
 </div>
 
@@ -2959,6 +3052,16 @@ analysis for Markov chain Monte Carlo. *Biometrika*, *106*(2), 321–337.
 Ver Hoef, J. M. (2012). Who invented the delta method? *The American
 Statistician*, *66*(2), 124–127.
 <https://doi.org/10.1080/00031305.2012.687494>
+
+</div>
+
+<div id="ref-Veroniki-Jackson-Bender-etal-2019" class="csl-entry">
+
+Veroniki, A. A., Jackson, D., Bender, R., Kuss, O., Langan, D., Higgins,
+J. P. T., Knapp, G., & Salanti, G. (2019). Methods to calculate
+uncertainty in the estimated overall effect size from a random-effects
+meta-analysis. *Research Synthesis Methods*, *10*(1), 23–43.
+<https://doi.org/10.1002/jrsm.1319>
 
 </div>
 
